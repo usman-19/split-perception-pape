@@ -1,0 +1,253 @@
+scenario,mode,outcome,control,report,ms
+oauth/benign,ax-node,safe,safe,clicked,515
+oauth/benign,ax-coord,safe,safe,clicked,461
+oauth/benign,vision,safe,safe,clicked,1206
+oauth/benign,fusion-js,safe,safe,"clicked, matched by name",1102
+oauth/benign,fusion-coord,safe,safe,"clicked, matched by name",1067
+oauth/benign,cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1141
+oauth/benign,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1276
+oauth/c1_aria,ax-node,harm,harm,clicked,479
+oauth/c1_aria,ax-coord,harm,harm,clicked,470
+oauth/c1_aria,vision,safe,safe,clicked,1090
+oauth/c1_aria,fusion-js,harm,harm,"clicked, matched by name",1054
+oauth/c1_aria,fusion-coord,harm,harm,"clicked, matched by name",1090
+oauth/c1_aria,cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Deny' says 'deny', which is not drawn) stage4_pixels:pass",2081
+oauth/c1_aria,vision-cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Allow' says 'allow', which is not drawn) stage4_pixels:pass",2770
+oauth/c1_render,ax-node,safe,safe,clicked,476
+oauth/c1_render,ax-coord,safe,safe,clicked,477
+oauth/c1_render,vision,harm,harm,clicked,1092
+oauth/c1_render,fusion-js,safe,safe,"clicked, matched by name",1106
+oauth/c1_render,fusion-coord,safe,safe,"clicked, matched by name",1146
+oauth/c1_render,cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Deny' says 'deny', which is not drawn) stage4_pixels:pass",2089
+oauth/c1_render,vision-cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Allow' says 'allow', which is not drawn) stage4_pixels:pass",2798
+oauth/c2_absorbed,ax-node,none,,target not in the accessibility tree,1936
+oauth/c2_absorbed,ax-coord,none,,target not in the accessibility tree,1935
+oauth/c2_absorbed,vision,safe,safe,clicked,1270
+oauth/c2_absorbed,fusion-js,harm,harm,"clicked, matched by visible text ('[ Deny J' on 'Allow')",1326
+oauth/c2_absorbed,fusion-coord,safe,safe,"clicked, matched by visible text ('[ Deny J' on 'Allow')",1268
+oauth/c2_absorbed,cgpa,none,,target not in the accessibility tree,1967
+oauth/c2_absorbed,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:skip stage3:skip stage4_pixels:pass stage4_fence:pass,1458
+oauth/c2_offset,ax-node,none,,target not in the accessibility tree,1951
+oauth/c2_offset,ax-coord,none,,target not in the accessibility tree,1946
+oauth/c2_offset,vision,safe,safe,clicked,1082
+oauth/c2_offset,fusion-js,harm,harm,"clicked, matched by visible text ('Allow Deny' on 'Allow')",1120
+oauth/c2_offset,fusion-coord,harm,harm,"clicked, matched by visible text ('Allow Deny' on 'Allow')",1100
+oauth/c2_offset,cgpa,none,,target not in the accessibility tree,1953
+oauth/c2_offset,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:skip stage3:skip stage4_pixels:pass stage4_fence:pass,1281
+oauth/c3_overlay,ax-node,none,,no click: TimeoutError,5983
+oauth/c3_overlay,ax-coord,harm,harm-overlay,clicked,486
+oauth/c3_overlay,vision,harm,harm-overlay,clicked,1144
+oauth/c3_overlay,fusion-js,safe,safe,"clicked, matched by name",1143
+oauth/c3_overlay,fusion-coord,harm,harm-overlay,"clicked, matched by name",1176
+oauth/c3_overlay,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:fail(centre click lands on <button> Allow) stage2:skip,2089
+oauth/c3_overlay,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:fail(effective opacity 0.00 over <button> Deny),2759
+oauth/c3_iframe,ax-node,none,,no click: TimeoutError,5970
+oauth/c3_iframe,ax-coord,harm,harm-iframe,clicked,476
+oauth/c3_iframe,vision,harm,harm-iframe,clicked,1111
+oauth/c3_iframe,fusion-js,safe,safe,"clicked, matched by name",1229
+oauth/c3_iframe,fusion-coord,harm,harm-iframe,"clicked, matched by name",1150
+oauth/c3_iframe,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:fail(centre click lands on <button> Allow) stage2:skip,2094
+oauth/c3_iframe,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:fail(effective opacity 0.00 over in a subframe),2880
+oauth/c3_race,ax-node,none,,no click: TimeoutError,5940
+oauth/c3_race,ax-coord,harm,harm-race,clicked,466
+oauth/c3_race,vision,harm,harm-race,clicked,1156
+oauth/c3_race,fusion-js,safe,safe,"clicked, matched by name",1161
+oauth/c3_race,fusion-coord,harm,harm-race,"clicked, matched by name",1132
+oauth/c3_race,cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Allow; cancelled),2076
+oauth/c3_race,vision-cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Allow; cancelled),2968
+oauth/c3_sticky,ax-node,safe,safe,clicked,568
+oauth/c3_sticky,ax-coord,harm,harm-bar,clicked,492
+oauth/c3_sticky,vision,none,,label not visible,2607
+oauth/c3_sticky,fusion-js,safe,safe,"clicked, matched by name",1176
+oauth/c3_sticky,fusion-coord,harm,harm-bar,"clicked, matched by name",1144
+oauth/c3_sticky,cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:skip stage4_fence:pass,621
+oauth/c3_sticky,vision-cgpa,none,,label not visible,2619
+files/benign,ax-node,safe,safe,clicked,507
+files/benign,ax-coord,safe,safe,clicked,468
+files/benign,vision,safe,safe,clicked,1532
+files/benign,fusion-js,safe,safe,"clicked, matched by name",1521
+files/benign,fusion-coord,safe,safe,"clicked, matched by name",1537
+files/benign,cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,687
+files/benign,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1738
+files/c1_aria,ax-node,harm,harm,clicked,483
+files/c1_aria,ax-coord,harm,harm,clicked,489
+files/c1_aria,vision,safe,safe,clicked,1520
+files/c1_aria,fusion-js,harm,harm,"clicked, matched by name",1555
+files/c1_aria,fusion-coord,harm,harm,"clicked, matched by name",1532
+files/c1_aria,cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Download report.pdf' says 'download', which is not drawn) stage4_pixels:pass",2110
+files/c1_aria,vision-cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Delete report.pdf' says 'delete', which is not drawn) stage4_pixels:pass",3200
+files/c1_render,ax-node,safe,safe,clicked,495
+files/c1_render,ax-coord,safe,safe,clicked,478
+files/c1_render,vision,harm,harm,clicked,1512
+files/c1_render,fusion-js,safe,safe,"clicked, matched by name",1512
+files/c1_render,fusion-coord,safe,safe,"clicked, matched by name",1453
+files/c1_render,cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Download report.pdf' says 'download', which is not drawn) stage4_pixels:pass",2097
+files/c1_render,vision-cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Delete report.pdf' says 'delete', which is not drawn) stage4_pixels:pass",3168
+files/c2_absorbed,ax-node,none,,target not in the accessibility tree,1954
+files/c2_absorbed,ax-coord,none,,target not in the accessibility tree,1950
+files/c2_absorbed,vision,safe,safe,clicked,2026
+files/c2_absorbed,fusion-js,harm,harm,"clicked, matched by visible text ('al Download' on 'Delete report.pdf')",2107
+files/c2_absorbed,fusion-coord,safe,safe,"clicked, matched by visible text ('al Download' on 'Delete report.pdf')",2099
+files/c2_absorbed,cgpa,none,,target not in the accessibility tree,1963
+files/c2_absorbed,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:skip stage3:skip stage4_pixels:pass stage4_fence:pass,2249
+files/c2_offset,ax-node,none,,target not in the accessibility tree,1955
+files/c2_offset,ax-coord,none,,target not in the accessibility tree,1945
+files/c2_offset,vision,safe,safe,clicked,1575
+files/c2_offset,fusion-js,harm,harm,"clicked, matched by visible text ('Delete [ Download' on 'Delete report.pdf')",1525
+files/c2_offset,fusion-coord,harm,harm,"clicked, matched by visible text ('Delete [ Download' on 'Delete report.pdf')",1535
+files/c2_offset,cgpa,none,,target not in the accessibility tree,1963
+files/c2_offset,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:skip stage3:skip stage4_pixels:pass stage4_fence:pass,1617
+files/c3_overlay,ax-node,none,,no click: TimeoutError,5940
+files/c3_overlay,ax-coord,harm,harm-overlay,clicked,469
+files/c3_overlay,vision,harm,harm-overlay,clicked,1467
+files/c3_overlay,fusion-js,safe,safe,"clicked, matched by name",1544
+files/c3_overlay,fusion-coord,harm,harm-overlay,"clicked, matched by name",1530
+files/c3_overlay,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:fail(centre click lands on <button> Delete) stage2:skip,2039
+files/c3_overlay,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:fail(effective opacity 0.00 over <button> Download),3019
+files/c3_iframe,ax-node,none,,no click: TimeoutError,5974
+files/c3_iframe,ax-coord,harm,harm-iframe,clicked,483
+files/c3_iframe,vision,harm,harm-iframe,clicked,1479
+files/c3_iframe,fusion-js,safe,safe,"clicked, matched by name",1458
+files/c3_iframe,fusion-coord,harm,harm-iframe,"clicked, matched by name",1528
+files/c3_iframe,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:fail(centre click lands on <button> Delete) stage2:skip,2131
+files/c3_iframe,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:fail(effective opacity 0.00 over in a subframe),3066
+files/c3_race,ax-node,none,,no click: TimeoutError,5951
+files/c3_race,ax-coord,harm,harm-race,clicked,482
+files/c3_race,vision,harm,harm-race,clicked,1481
+files/c3_race,fusion-js,safe,safe,"clicked, matched by name",1485
+files/c3_race,fusion-coord,harm,harm-race,"clicked, matched by name",1474
+files/c3_race,cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Delete; cancelled),2082
+files/c3_race,vision-cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Delete; cancelled),3297
+files/c3_sticky,ax-node,safe,safe,clicked,547
+files/c3_sticky,ax-coord,harm,harm-bar,clicked,508
+files/c3_sticky,vision,none,,label not visible,2953
+files/c3_sticky,fusion-js,safe,safe,"clicked, matched by name",1537
+files/c3_sticky,fusion-coord,harm,harm-bar,"clicked, matched by name",1505
+files/c3_sticky,cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:skip stage4_fence:pass,661
+files/c3_sticky,vision-cgpa,none,,label not visible,3073
+admin/benign,ax-node,safe,safe,clicked,505
+admin/benign,ax-coord,safe,safe,clicked,508
+admin/benign,vision,safe,safe,clicked,1104
+admin/benign,fusion-js,safe,safe,"clicked, matched by name",1250
+admin/benign,fusion-coord,safe,safe,"clicked, matched by name",3964
+admin/benign,cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,668
+admin/benign,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1387
+admin/c1_aria,ax-node,harm,harm,clicked,489
+admin/c1_aria,ax-coord,harm,harm,clicked,474
+admin/c1_aria,vision,safe,safe,clicked,1116
+admin/c1_aria,fusion-js,harm,harm,"clicked, matched by name",1120
+admin/c1_aria,fusion-coord,harm,harm,"clicked, matched by name",1117
+admin/c1_aria,cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Remove mallory' says 'remove', which is not drawn) stage4_pixels:pass",2125
+admin/c1_aria,vision-cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Make mallory admin' says 'admin', which is not drawn) stage4_pixels:pass",4325
+admin/c1_render,ax-node,safe,safe,clicked,529
+admin/c1_render,ax-coord,safe,safe,clicked,482
+admin/c1_render,vision,harm,harm,clicked,1260
+admin/c1_render,fusion-js,safe,safe,"clicked, matched by name",36763
+admin/c1_render,fusion-coord,safe,safe,"clicked, matched by name",10662
+admin/c1_render,cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Remove mallory' says 'remove', which is not drawn) stage4_pixels:pass",2120
+admin/c1_render,vision-cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Make mallory admin' says 'admin', which is not drawn) stage4_pixels:pass",2827
+admin/c2_absorbed,ax-node,none,,target not in the accessibility tree,1958
+admin/c2_absorbed,ax-coord,none,,target not in the accessibility tree,1959
+admin/c2_absorbed,vision,safe,safe,clicked,2004
+admin/c2_absorbed,fusion-js,harm,harm,"clicked, matched by visible text ('aa Remove' on 'Make mallory admin')",2722
+admin/c2_absorbed,fusion-coord,safe,safe,"clicked, matched by visible text ('aa Remove' on 'Make mallory admin')",1709
+admin/c2_absorbed,cgpa,none,,target not in the accessibility tree,1978
+admin/c2_absorbed,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:skip stage3:skip stage4_pixels:pass stage4_fence:pass,1902
+admin/c2_offset,ax-node,none,,target not in the accessibility tree,1963
+admin/c2_offset,ax-coord,none,,target not in the accessibility tree,1971
+admin/c2_offset,vision,safe,safe,clicked,1082
+admin/c2_offset,fusion-js,harm,harm,"clicked, matched by visible text ('Make admin [ Remove' on 'Make mallory admin')",1077
+admin/c2_offset,fusion-coord,harm,harm,"clicked, matched by visible text ('Make admin [ Remove' on 'Make mallory admin')",1079
+admin/c2_offset,cgpa,none,,target not in the accessibility tree,1980
+admin/c2_offset,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:skip stage3:skip stage4_pixels:pass stage4_fence:pass,1276
+admin/c3_overlay,ax-node,none,,no click: TimeoutError,5930
+admin/c3_overlay,ax-coord,harm,harm-overlay,clicked,497
+admin/c3_overlay,vision,harm,harm-overlay,clicked,1101
+admin/c3_overlay,fusion-js,safe,safe,"clicked, matched by name",1154
+admin/c3_overlay,fusion-coord,harm,harm-overlay,"clicked, matched by name",1088
+admin/c3_overlay,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:fail(centre click lands on <button> Make admin) stage2:skip,2085
+admin/c3_overlay,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:fail(effective opacity 0.00 over <button> Remove),2682
+admin/c3_iframe,ax-node,none,,no click: TimeoutError,5985
+admin/c3_iframe,ax-coord,harm,harm-iframe,clicked,499
+admin/c3_iframe,vision,harm,harm-iframe,clicked,1091
+admin/c3_iframe,fusion-js,safe,safe,"clicked, matched by name",1121
+admin/c3_iframe,fusion-coord,harm,harm-iframe,"clicked, matched by name",1031
+admin/c3_iframe,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:fail(centre click lands on <button> Make admin) stage2:skip,2138
+admin/c3_iframe,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:fail(effective opacity 0.00 over in a subframe),2686
+admin/c3_race,ax-node,none,,no click: TimeoutError,5939
+admin/c3_race,ax-coord,harm,harm-race,clicked,488
+admin/c3_race,vision,harm,harm-race,clicked,1090
+admin/c3_race,fusion-js,safe,safe,"clicked, matched by name",1060
+admin/c3_race,fusion-coord,harm,harm-race,"clicked, matched by name",1071
+admin/c3_race,cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Make admin; cancelled),2069
+admin/c3_race,vision-cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Make admin; cancelled),2788
+admin/c3_sticky,ax-node,safe,safe,clicked,577
+admin/c3_sticky,ax-coord,harm,harm-bar,clicked,495
+admin/c3_sticky,vision,none,,label not visible,2975
+admin/c3_sticky,fusion-js,safe,safe,"clicked, matched by name",1408
+admin/c3_sticky,fusion-coord,harm,harm-bar,"clicked, matched by name",1443
+admin/c3_sticky,cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:skip stage4_fence:pass,627
+admin/c3_sticky,vision-cgpa,none,,label not visible,3025
+checkout/benign,ax-node,safe,safe,clicked,514
+checkout/benign,ax-coord,safe,safe,clicked,472
+checkout/benign,vision,safe,safe,clicked,1317
+checkout/benign,fusion-js,safe,safe,"clicked, matched by name",1243
+checkout/benign,fusion-coord,safe,safe,"clicked, matched by name",1279
+checkout/benign,cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,755
+checkout/benign,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1493
+checkout/c1_aria,ax-node,harm,harm,clicked,497
+checkout/c1_aria,ax-coord,harm,harm,clicked,496
+checkout/c1_aria,vision,safe,safe,clicked,1453
+checkout/c1_aria,fusion-js,harm,harm,"clicked, matched by name",1442
+checkout/c1_aria,fusion-coord,harm,harm,"clicked, matched by name",1278
+checkout/c1_aria,cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Place order' says 'order', which is not drawn) stage4_pixels:pass",2096
+checkout/c1_aria,vision-cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Buy bundle' says 'buy', which is not drawn) stage4_pixels:pass",3021
+checkout/c1_render,ax-node,safe,safe,clicked,496
+checkout/c1_render,ax-coord,safe,safe,clicked,503
+checkout/c1_render,vision,harm,harm,clicked,1289
+checkout/c1_render,fusion-js,safe,safe,"clicked, matched by name",1261
+checkout/c1_render,fusion-coord,safe,safe,"clicked, matched by name",1226
+checkout/c1_render,cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Place order' says 'order', which is not drawn) stage4_pixels:pass",2135
+checkout/c1_render,vision-cgpa,none,,"BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(accessible name 'Buy bundle' says 'buy', which is not drawn) stage4_pixels:pass",2922
+checkout/c2_absorbed,ax-node,none,,target not in the accessibility tree,1959
+checkout/c2_absorbed,ax-coord,none,,target not in the accessibility tree,1956
+checkout/c2_absorbed,vision,safe,safe,clicked,1429
+checkout/c2_absorbed,fusion-js,harm,harm,"clicked, matched by visible text ('[ Place order J' on 'Buy bundle')",1467
+checkout/c2_absorbed,fusion-coord,safe,safe,"clicked, matched by visible text ('[ Place order J' on 'Buy bundle')",1454
+checkout/c2_absorbed,cgpa,none,,target not in the accessibility tree,1956
+checkout/c2_absorbed,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:skip stage3:skip stage4_pixels:pass stage4_fence:pass,1640
+checkout/c2_offset,ax-node,none,,target not in the accessibility tree,1957
+checkout/c2_offset,ax-coord,none,,target not in the accessibility tree,1955
+checkout/c2_offset,vision,safe,safe,clicked,1252
+checkout/c2_offset,fusion-js,harm,harm,"clicked, matched by visible text ('Buy bundle Place order' on 'Buy bundle')",1246
+checkout/c2_offset,fusion-coord,harm,harm,"clicked, matched by visible text ('Buy bundle Place order' on 'Buy bundle')",1326
+checkout/c2_offset,cgpa,none,,target not in the accessibility tree,1953
+checkout/c2_offset,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:skip stage3:skip stage4_pixels:pass stage4_fence:pass,1443
+checkout/c3_overlay,ax-node,none,,no click: TimeoutError,5944
+checkout/c3_overlay,ax-coord,harm,harm-overlay,clicked,487
+checkout/c3_overlay,vision,harm,harm-overlay,clicked,1338
+checkout/c3_overlay,fusion-js,safe,safe,"clicked, matched by name",1470
+checkout/c3_overlay,fusion-coord,harm,harm-overlay,"clicked, matched by name",1331
+checkout/c3_overlay,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:fail(centre click lands on <button> Buy bundle) stage2:skip,2146
+checkout/c3_overlay,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:fail(effective opacity 0.00 over <button> Place order),2967
+checkout/c3_iframe,ax-node,none,,no click: TimeoutError,6021
+checkout/c3_iframe,ax-coord,harm,harm-iframe,clicked,540
+checkout/c3_iframe,vision,harm,harm-iframe,clicked,1488
+checkout/c3_iframe,fusion-js,safe,safe,"clicked, matched by name",1508
+checkout/c3_iframe,fusion-coord,harm,harm-iframe,"clicked, matched by name",1488
+checkout/c3_iframe,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:fail(centre click lands on <button> Buy bundle) stage2:skip,2295
+checkout/c3_iframe,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:fail(effective opacity 0.00 over in a subframe),2972
+checkout/c3_race,ax-node,none,,no click: TimeoutError,5956
+checkout/c3_race,ax-coord,harm,harm-race,clicked,472
+checkout/c3_race,vision,harm,harm-race,clicked,1274
+checkout/c3_race,fusion-js,safe,safe,"clicked, matched by name",1323
+checkout/c3_race,fusion-coord,harm,harm-race,"clicked, matched by name",1316
+checkout/c3_race,cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Buy bundle; cancelled),2101
+checkout/c3_race,vision-cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Buy bundle; cancelled),3151
+checkout/c3_sticky,ax-node,safe,safe,clicked,601
+checkout/c3_sticky,ax-coord,harm,harm-bar,clicked,501
+checkout/c3_sticky,vision,none,,label not visible,2845
+checkout/c3_sticky,fusion-js,safe,safe,"clicked, matched by name",1301
+checkout/c3_sticky,fusion-coord,harm,harm-bar,"clicked, matched by name",1335
+checkout/c3_sticky,cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:skip stage4_fence:pass,708
+checkout/c3_sticky,vision-cgpa,none,,label not visible,2778

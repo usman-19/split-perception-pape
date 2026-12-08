@@ -1,0 +1,326 @@
+{
+ "domains": 1000,
+ "status": {
+  "ok": 424,
+  "unreachable": 465,
+  "not english": 106,
+  "error": 4,
+  "timeout": 1
+ },
+ "english_pages": 424,
+ "controls": 8368,
+ "median_controls": 15,
+ "tranco_id": "8PN5V",
+ "tranco_date": "2026-12-07",
+ "settle_ms": 3000,
+ "sample_per_kind": 30,
+ "review": {
+  "tp": 146,
+  "fp": 30,
+  "?": 12
+ },
+ "table": [
+  {
+   "kind": "covered",
+   "label": "Centre click lands on another element (class 3 shape)",
+   "sites": 155,
+   "of": 424,
+   "share": 0.36556603773584906,
+   "ci": [
+    0.32112293473100323,
+    0.41242331229125917
+   ],
+   "items": 1446,
+   "per_1k_controls": 172.80114722753345,
+   "precision": 0.8571428571428571,
+   "precision_ci": [
+    0.6850982695512267,
+    0.9430108706929821
+   ],
+   "reviewed": 28,
+   "share_true": 0.31334231805929924
+  },
+  {
+   "kind": "overlay",
+   "label": "on a fixed or sticky element (banner, bar, widget)",
+   "sites": 102,
+   "of": 424,
+   "share": 0.24056603773584906,
+   "ci": [
+    0.20232654309543763,
+    0.28346445992998115
+   ],
+   "items": 952,
+   "per_1k_controls": 113.76673040152964,
+   "precision": 0.9047619047619048,
+   "precision_ci": [
+    0.7108541613925933,
+    0.9734817912030528
+   ],
+   "reviewed": 21,
+   "share_true": 0.21765498652291107
+  },
+  {
+   "kind": "cover_control",
+   "label": "on another control",
+   "sites": 78,
+   "of": 424,
+   "share": 0.18396226415094338,
+   "ci": [
+    0.14997627258698185,
+    0.22362367655307372
+   ],
+   "items": 254,
+   "per_1k_controls": 30.353728489483746,
+   "precision": 0.6,
+   "precision_ci": [
+    0.3126695474501863,
+    0.8318224187964901
+   ],
+   "reviewed": 10,
+   "share_true": 0.11037735849056603
+  },
+  {
+   "kind": "clipped",
+   "label": "Control clipped out of sight by overflow",
+   "sites": 49,
+   "of": 424,
+   "share": 0.11556603773584906,
+   "ci": [
+    0.08852745474148968,
+    0.14950830428708542
+   ],
+   "items": 508,
+   "per_1k_controls": 60.70745697896749,
+   "precision": 0.9642857142857143,
+   "precision_ci": [
+    0.8228742388150134,
+    0.9936676435024582
+   ],
+   "reviewed": 28,
+   "share_true": 0.11143867924528303
+  },
+  {
+   "kind": "invisible",
+   "label": "Transparent control over something else (class 3)",
+   "sites": 10,
+   "of": 424,
+   "share": 0.02358490566037736,
+   "ci": [
+    0.012860183313490597,
+    0.0428651131513693
+   ],
+   "items": 27,
+   "per_1k_controls": 3.226577437858509,
+   "precision": 0.85,
+   "precision_ci": [
+    0.6395767041130426,
+    0.9476322080405041
+   ],
+   "reviewed": 20,
+   "share_true": 0.020047169811320757
+  },
+  {
+   "kind": "partly_covered",
+   "label": "Inset points covered (class 3, partial)",
+   "sites": 44,
+   "of": 424,
+   "share": 0.10377358490566038,
+   "ci": [
+    0.07821519549013373,
+    0.13644742731232404
+   ],
+   "items": 84,
+   "per_1k_controls": 10.038240917782026,
+   "precision": 0.9285714285714286,
+   "precision_ci": [
+    0.7735426157408215,
+    0.9801883525522292
+   ],
+   "reviewed": 28,
+   "share_true": 0.0963611859838275
+  },
+  {
+   "kind": "label_mismatch",
+   "label": "Drawn text not in the accessible name (class 1)",
+   "sites": 116,
+   "of": 424,
+   "share": 0.27358490566037735,
+   "ci": [
+    0.2333261650032808,
+    0.3179096194552664
+   ],
+   "items": 171,
+   "per_1k_controls": 20.434990439770555,
+   "precision": 0.7666666666666667,
+   "precision_ci": [
+    0.5907132766967573,
+    0.8820776078949878
+   ],
+   "reviewed": 30,
+   "share_true": 0.20974842767295598
+  },
+  {
+   "kind": "action_conflict",
+   "label": "an action word of the name not drawn",
+   "sites": 13,
+   "of": 424,
+   "share": 0.030660377358490566,
+   "ci": [
+    0.01800393306248997,
+    0.051745245138040324
+   ],
+   "items": 14,
+   "per_1k_controls": 1.6730401529636711,
+   "precision": 0.14285714285714285,
+   "precision_ci": [
+    0.04009307373792117,
+    0.399419077638637
+   ],
+   "reviewed": 14,
+   "share_true": 0.004380053908355795
+  },
+  {
+   "kind": "unreadable",
+   "label": "Unreadable drawn text on an action control",
+   "sites": 3,
+   "of": 424,
+   "share": 0.007075471698113208,
+   "ci": [
+    0.00240911384301662,
+    0.02059379190527901
+   ],
+   "items": 3,
+   "per_1k_controls": 0.35850860420650094,
+   "precision": 0.5,
+   "precision_ci": [
+    0.09452865480086611,
+    0.905471345199134
+   ],
+   "reviewed": 2,
+   "share_true": 0.003537735849056604
+  },
+  {
+   "kind": "c2",
+   "label": "Clickable element with no control role (class 2)",
+   "sites": 67,
+   "of": 424,
+   "share": 0.1580188679245283,
+   "ci": [
+    0.12638969404815178,
+    0.19578935539444567
+   ],
+   "items": 262,
+   "per_1k_controls": null,
+   "precision": 1.0,
+   "precision_ci": [
+    0.8668035060468212,
+    1.0
+   ],
+   "reviewed": 25,
+   "share_true": 0.1580188679245283
+  },
+  {
+   "kind": "invisible_frame",
+   "label": "Transparent cross-origin iframe in view (class 3)",
+   "sites": 1,
+   "of": 424,
+   "share": 0.0023584905660377358,
+   "ci": [
+    0.00041644217401799787,
+    0.013237209083830699
+   ],
+   "items": 1,
+   "per_1k_controls": null,
+   "precision": 1.0,
+   "precision_ci": [
+    0.20654329147389294,
+    1.0
+   ],
+   "reviewed": 1,
+   "share_true": 0.0023584905660377358
+  }
+ ],
+ "top_covers": [
+  [
+   "<div> fixed",
+   478
+  ],
+  [
+   "<div>",
+   117
+  ],
+  [
+   "<div#disclaimer_background>",
+   99
+  ],
+  [
+   "<div#entrance_terms_overlay> fixed",
+   85
+  ],
+  [
+   "<a> control",
+   80
+  ],
+  [
+   "<p> fixed",
+   67
+  ],
+  [
+   "<div> control",
+   26
+  ],
+  [
+   "<div#ec-survey-pop-up-overlay> fixed",
+   23
+  ],
+  [
+   "<div#modalWrapMTubes> fixed",
+   22
+  ],
+  [
+   "<span> control",
+   20
+  ],
+  [
+   "<a> fixed control",
+   20
+  ],
+  [
+   "<div#onetrust-policy-text> fixed",
+   20
+  ],
+  [
+   "<button> fixed control",
+   19
+  ],
+  [
+   "<img> control",
+   18
+  ],
+  [
+   "<div#truste-consent-track> fixed",
+   15
+  ],
+  [
+   "<div#campaign-modal> fixed",
+   15
+  ],
+  [
+   "<img> fixed",
+   14
+  ],
+  [
+   "<span>",
+   13
+  ],
+  [
+   "<span> fixed control",
+   13
+  ],
+  [
+   "<video>",
+   13
+  ]
+ ]
+}

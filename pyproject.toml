@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cgpa"
+version = "0.6.1"
+description = "Compositor-Grounded Perception Attestation: deterministic action attestation for computer-use agents"
+requires-python = ">=3.10"
+dependencies = ["playwright>=1.40", "Pillow>=10", "numpy>=1.24"]
+
+[project.optional-dependencies]
+fastocr = ["rapidocr>=3.10", "onnxruntime>=1.17"]
+tesserocr = ["tesserocr>=2.6"]
+easyocr = ["easyocr"]
+browseruse = ["browser-use==1.0.9"]
+mcp = ["mcp>=1.9"]
+llm = ["openai>=1.40"]
+test = ["pytest>=8", "pytest-asyncio>=0.24"]
+
+[tool.setuptools]
+packages = ["cgpa", "testbed", "harnesses", "crawl"]
+
+[tool.setuptools.package-data]
+cgpa = ["js/*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+markers = ["ocr: needs an OCR backend", "matrix: full testbed outcome matrix (about 6 minutes)"]
+addopts = "-m 'not matrix'"

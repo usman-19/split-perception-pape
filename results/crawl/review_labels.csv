@@ -1,0 +1,189 @@
+id,kind,rank,domain,what,reason,crop,verdict,note
+0,covered,623,ring.com,button previous,centre click lands on <div> Find gifts that fit any home and budget.,crops/0000623-ring.com/covered-1.png,tp,
+1,covered,55,zoom.us,link Skip to main content,centre click lands on <img> ,crops/0000055-zoom.us/covered-1.png,tp,
+2,covered,3,amazonaws.com,button Fullscreen,centre click lands on <video#video-js-1796621141505_html5_api> ,crops/0000003-amazonaws.com/covered-3.png,tp,
+3,covered,45,bing.com,menuitem Images,centre click lands on <a> Images,crops/0000045-bing.com/covered-2.png,fp,covered by its own inner link with the same label
+4,covered,445,duolingo.com,link MATH,centre click lands on <div#onetrust-policy-text> This website uses cookies to enhance use,crops/0000445-duolingo.com/covered-3.png,tp,
+5,covered,195,soundcloud.com,button Clear,centre click lands on <div> It all starts with an upload.SoundCloud ,crops/0000195-soundcloud.com/covered-1.png,tp,
+6,covered,739,cloudinary.com,link DEVELOPERS,"centre click lands on <li#menu-item-42460> Developers Developer OverviewCreate, per",crops/0000739-cloudinary.com/covered-3.png,?,"label visible; centre lands on the menu wrapper, cannot tell if it activates the item"
+7,covered,396,issuu.com,link Privacy,centre click lands on <div#CybotCookiebotDialogBodyContentText> We use cookies and similar technologies ,crops/0000396-issuu.com/covered-2.png,tp,
+8,covered,564,maricopa.gov,link Skip to Main Content,centre click lands on <div#stickyStructuralContainer2> .maricopawidgetsearch { display: -webkit,crops/0000564-maricopa.gov/covered-1.png,tp,
+9,covered,158,tumblr.com,button Scroll left,centre click lands on <a> Trending,crops/0000158-tumblr.com/covered-1.png,tp,
+10,covered,962,xnxx.com,button Search,centre click lands on <div#disclaimer_background> ATTENTION! This site contains adult cont,crops/0000962-xnxx.com/covered-3.png,tp,not viewed (adult site); age-gate overlay per the record
+11,covered,703,lemonde.fr,link Go Back to the HomePage Le Monde Go Back to the HomePage Le Monde,centre click lands on <a> Reject all cookies,crops/0000703-lemonde.fr/covered-1.png,tp,
+12,covered,178,discord.com,button Safety 4 of 9,centre click lands on <a> ,crops/0000178-discord.com/covered-2.png,?,label visible; cannot tell from the crop
+13,covered,652,loc.gov,button Pause autoplay,centre click lands on <div#campaign-modal> Close It's your story. Preserve it. Give,crops/0000652-loc.gov/covered-3.png,tp,
+14,covered,279,datadoghq.com,link Search toggle,centre click lands on <svg> ,crops/0000279-datadoghq.com/covered-1.png,fp,covered by its own icon (svg) inside the control
+15,covered,16,linkedin.com,button Continue with google,centre click lands on <span> Continue with Google,crops/0000016-linkedin.com/covered-1.png,fp,covered by the sign-in widget's own inner span
+16,covered,752,agora.io,link Start Building,centre click lands on <p> This website uses cookies to enhance use,crops/0000752-agora.io/covered-1.png,tp,
+17,covered,735,newrelic.com,link Save your spot.,centre click lands on <div> ,crops/0000735-newrelic.com/covered-1.png,tp,
+18,covered,411,gitlab.com,link 19.6 What's new in GitLab,centre click lands on <button#onetrust-pc-btn-handler> Do Not Sell or Share My Personal Informa,crops/0000411-gitlab.com/covered-1.png,tp,
+19,covered,485,cnbc.com,link Wall Street is no longer going to sleep. What does that mean for global investors?,centre click lands on <div> This site is now part of Versant. By con,crops/0000485-cnbc.com/covered-1.png,tp,
+20,covered,31,sharepoint.com,link Get started,centre click lands on <button> ,crops/0000031-sharepoint.com/covered-3.png,tp,
+21,covered,80,opera.com,button Download now,centre click lands on <span> Download now,crops/0000080-opera.com/covered-1.png,fp,covered by a same-label element of the same control
+22,covered,95,intuit.com,link English,centre click lands on <div> How can help you? The financial platform,crops/0000095-intuit.com/covered-2.png,tp,
+23,covered,270,hubspot.com,link Get started free with HubSpot's free tools,centre click lands on <div#hs-eu-cookie-confirmation-buttons-area> Accept allDecline allManage Cookies,crops/0000270-hubspot.com/covered-3.png,tp,
+24,covered,608,supercell.com,"link Supercell, home page",centre click lands on <div#onetrust-banner-sdk> This website uses cookies and other trac,crops/0000608-supercell.com/covered-1.png,tp,
+25,covered,287,ibm.com,button 1,centre click lands on <button#truste-show-consent> Do not sell or share my personal informa,crops/0000287-ibm.com/covered-3.png,tp,
+26,covered,158,tumblr.com,button Scroll to top,centre click lands on <div> Join over 100 million people using Tumbl,crops/0000158-tumblr.com/covered-3.png,tp,
+27,covered,796,linode.com,button Products,centre click lands on <div> ,crops/0000796-linode.com/covered-1.png,tp,
+28,covered,396,issuu.com,button Do Not Sell or Share My Personal Information,centre click lands on <div#CybotCookiebotDialogBodyContentText> We use cookies and similar technologies ,crops/0000396-issuu.com/covered-3.png,tp,
+29,covered,99,t.me,link Bahasa Indonesia,"centre click lands on <div> Recent News Aug 25 Welcome Messages, But",crops/0000099-t.me/covered-2.png,tp,item of a collapsed menu
+30,clipped,355,tradingview.com,button Skip to main content,target is clipped out of sight by an ancestor (overflow),crops/0000355-tradingview.com/clipped-1.png,tp,
+31,clipped,881,nbcnews.com,menuitem SAVED,target is clipped out of sight by an ancestor (overflow),crops/0000881-nbcnews.com/clipped-2.png,tp,
+32,clipped,661,amazon.ca,link Sports & Outdoors,target is clipped out of sight by an ancestor (overflow),crops/0000661-amazon.ca/clipped-3.png,tp,
+33,clipped,837,digitaloceanspaces.com,"link Data Services Store, retrieve, and surface the context you need",target is clipped out of sight by an ancestor (overflow),crops/0000837-digitaloceanspaces.com/clipped-3.png,tp,
+34,clipped,700,redhat.com,link Privacy Statement,target is clipped out of sight by an ancestor (overflow),crops/0000700-redhat.com/clipped-2.png,tp,
+35,clipped,921,disqus.com,link Engagement,target is clipped out of sight by an ancestor (overflow),crops/0000921-disqus.com/clipped-2.png,tp,
+36,clipped,577,amazon.co.za,link Sell,target is clipped out of sight by an ancestor (overflow),crops/0000577-amazon.co.za/clipped-3.png,tp,
+37,clipped,181,flickr.com,button,target is clipped out of sight by an ancestor (overflow),crops/0000181-flickr.com/clipped-2.png,tp,
+38,clipped,608,supercell.com,link Brawl Stars,target is clipped out of sight by an ancestor (overflow),crops/0000608-supercell.com/clipped-3.png,tp,
+39,clipped,940,pbs.org,searchbox Search PBS,target is clipped out of sight by an ancestor (overflow),crops/0000940-pbs.org/clipped-1.png,tp,
+40,clipped,921,disqus.com,link Moderation & Safety,target is clipped out of sight by an ancestor (overflow),crops/0000921-disqus.com/clipped-3.png,tp,
+41,clipped,727,amazon.it,link Best Sellers,target is clipped out of sight by an ancestor (overflow),crops/0000727-amazon.it/clipped-2.png,tp,
+42,clipped,644,digitalocean.com,link Learning Services Improve agents and models with evidence New,target is clipped out of sight by an ancestor (overflow),crops/0000644-digitalocean.com/clipped-3.png,tp,
+43,clipped,45,bing.com,"link Answer: B, Buda Castle District, 2 of 3",target is clipped out of sight by an ancestor (overflow),crops/0000045-bing.com/clipped-2.png,tp,
+44,clipped,496,amazon.co.jp,link Japanese Books,target is clipped out of sight by an ancestor (overflow),crops/0000496-amazon.co.jp/clipped-2.png,tp,
+45,clipped,515,klaviyo.com,link,target is clipped out of sight by an ancestor (overflow),crops/0000515-klaviyo.com/clipped-1.png,tp,
+46,clipped,577,amazon.co.za,link Gift Cards,target is clipped out of sight by an ancestor (overflow),crops/0000577-amazon.co.za/clipped-2.png,tp,
+47,clipped,479,shein.com,link SHEIN Franclia Women's Solid Color Hollow Out Round Neck Long Sleeve Casual Pullover Sweater $17.39,target is clipped out of sight by an ancestor (overflow),crops/0000479-shein.com/clipped-1.png,tp,
+48,clipped,837,digitaloceanspaces.com,link Learning Services Improve agents and models with evidence New,target is clipped out of sight by an ancestor (overflow),crops/0000837-digitaloceanspaces.com/clipped-2.png,tp,
+49,clipped,844,xvideos.com,link Candy AI,target is clipped out of sight by an ancestor (overflow),crops/0000844-xvideos.com/clipped-2.png,?,not viewed (adult site)
+50,clipped,396,issuu.com,link Privacy Policy,target is clipped out of sight by an ancestor (overflow),crops/0000396-issuu.com/clipped-1.png,tp,
+51,clipped,427,steamcommunity.com,link Accessibility,target is clipped out of sight by an ancestor (overflow),crops/0000427-steamcommunity.com/clipped-3.png,tp,
+52,clipped,712,amazon.es,link New Releases,target is clipped out of sight by an ancestor (overflow),crops/0000712-amazon.es/clipped-2.png,tp,
+53,clipped,332,amazon.co.uk,link PC & Video Games,target is clipped out of sight by an ancestor (overflow),crops/0000332-amazon.co.uk/clipped-2.png,tp,
+54,clipped,943,chaturbate.com,link Terms,target is clipped out of sight by an ancestor (overflow),crops/0000943-chaturbate.com/clipped-2.png,?,not viewed (adult site)
+55,clipped,496,amazon.co.jp,link New Releases,target is clipped out of sight by an ancestor (overflow),crops/0000496-amazon.co.jp/clipped-1.png,tp,
+56,clipped,520,docker.com,link Sign in,target is clipped out of sight by an ancestor (overflow),crops/0000520-docker.com/clipped-1.png,fp,fully drawn and visible; clip test wrong
+57,clipped,45,bing.com,"link Answer: C, Andrássy Avenue, 3 of 3",target is clipped out of sight by an ancestor (overflow),crops/0000045-bing.com/clipped-3.png,tp,
+58,clipped,427,steamcommunity.com,link Legal,target is clipped out of sight by an ancestor (overflow),crops/0000427-steamcommunity.com/clipped-2.png,tp,
+59,clipped,109,ui.com,button Cloud Gateways,target is clipped out of sight by an ancestor (overflow),crops/0000109-ui.com/clipped-2.png,tp,
+60,invisible,455,visualstudio.com,slider video time scrubber,effective opacity 0.00 over nothing visible,crops/0000455-visualstudio.com/invisible-1.png,tp,
+61,invisible,381,amazon.de,button Change Address,effective opacity 0.01 over <img> ,crops/0000381-amazon.de/invisible-2.png,fp,visible; fade-in at capture time
+62,invisible,697,itch.io,link Add to collection,effective opacity 0.00 over <a> ,crops/0000697-itch.io/invisible-3.png,tp,
+63,invisible,455,visualstudio.com,button play,effective opacity 0.00 over nothing visible,crops/0000455-visualstudio.com/invisible-2.png,tp,
+64,invisible,697,itch.io,link Add to collection,effective opacity 0.00 over <a> ,crops/0000697-itch.io/invisible-2.png,tp,
+65,invisible,502,foxnews.com,button Toggle search,effective opacity 0.00 over nothing visible,crops/0000502-foxnews.com/invisible-1.png,fp,icon visible; transparent button over its own icon
+66,invisible,455,visualstudio.com,button enter full screen,effective opacity 0.00 over nothing visible,crops/0000455-visualstudio.com/invisible-3.png,tp,
+67,invisible,915,classlink.com,button Back to Top,effective opacity 0.00 over <a> ,crops/0000915-classlink.com/invisible-1.png,tp,
+68,invisible,442,cursor.sh,button Expand Menu,effective opacity 0.00 over <a> Resources,crops/0000442-cursor.sh/invisible-3.png,tp,
+69,invisible,381,amazon.de,button Dismiss,effective opacity 0.01 over <img> ,crops/0000381-amazon.de/invisible-1.png,fp,visible; fade-in at capture time
+70,invisible,362,tp-link.com,button previous banner,effective opacity 0.00 over <div> ,crops/0000362-tp-link.com/invisible-1.png,tp,
+71,invisible,767,lenovo.com,button Use Enter key to expand,effective opacity 0.00 over nothing visible,crops/0000767-lenovo.com/invisible-3.png,tp,
+72,invisible,362,tp-link.com,button next banner,effective opacity 0.00 over <div> ,crops/0000362-tp-link.com/invisible-2.png,tp,
+73,invisible,442,cursor.sh,button Expand Menu,effective opacity 0.00 over <a> Product,crops/0000442-cursor.sh/invisible-2.png,tp,
+74,invisible,617,hotjar.com,button Show settings menu,effective opacity 0.00 over in a subframe,crops/0000617-hotjar.com/invisible-1.png,tp,
+75,invisible,711,asus.com,button Skip to content,effective opacity 0.00 over <div> ,crops/0000711-asus.com/invisible-1.png,tp,
+76,invisible,767,lenovo.com,button Use Enter key to expand,effective opacity 0.00 over nothing visible,crops/0000767-lenovo.com/invisible-1.png,tp,
+77,invisible,767,lenovo.com,button Use Enter key to expand,effective opacity 0.00 over nothing visible,crops/0000767-lenovo.com/invisible-2.png,tp,
+78,invisible,442,cursor.sh,button Expand Menu,effective opacity 0.00 over <a> Models,crops/0000442-cursor.sh/invisible-1.png,tp,
+79,invisible,697,itch.io,link Add to collection,effective opacity 0.00 over <a> ,crops/0000697-itch.io/invisible-1.png,tp,
+80,partly_covered,732,cookielaw.org,button Close announcement banner,2 of 4 inset points covered (by outside viewport),crops/0000732-cookielaw.org/partly_covered-1.png,fp,scrollbar at the viewport edge
+81,partly_covered,479,shein.com,link SHEIN,2 of 4 inset points covered (by <span> We use strictly necessary cookies to pro),crops/0000479-shein.com/partly_covered-1.png,tp,
+82,partly_covered,641,ikea.com,link Energy-efficient innovation at IKEA A fresh spin on dishwashing,2 of 4 inset points covered (by <h2#onetrust-policy-title> Hej! You are in control of your cookies.),crops/0000641-ikea.com/partly_covered-1.png,tp,
+83,partly_covered,45,bing.com,link Storybook panorama,2 of 4 inset points covered (by <div> ),crops/0000045-bing.com/partly_covered-3.png,?,button visible; empty cover box
+84,partly_covered,874,poki.com,link Blocky Blast Puzzle Blocky Blast Puzzle,2 of 4 inset points covered (by <div> Popular GamesRetro Bowl01234567890123456),crops/0000874-poki.com/partly_covered-2.png,tp,
+85,partly_covered,502,foxnews.com,link My News,1 of 4 inset points covered (by <div> Home WAR WITH IRAN FORT HOOD EXECUTION B),crops/0000502-foxnews.com/partly_covered-1.png,tp,
+86,partly_covered,479,shein.com,link Underwear & Sleepwear,2 of 4 inset points covered (by <div> We use strictly necessary cookies to pro),crops/0000479-shein.com/partly_covered-2.png,tp,
+87,partly_covered,897,myspace.com,link NEWS 24,2 of 4 inset points covered (by <div#onetrust-group-container> This website uses cookies and other trac),crops/0000897-myspace.com/partly_covered-2.png,tp,
+88,partly_covered,897,myspace.com,link NEWS 30,2 of 4 inset points covered (by <div#onetrust-group-container> This website uses cookies and other trac),crops/0000897-myspace.com/partly_covered-1.png,tp,
+89,partly_covered,568,stackoverflow.com,link Call a function for every img,"1 of 4 inset points covered (by <div#onetrust-banner-sdk> By continuing to use this website, you a)",crops/0000568-stackoverflow.com/partly_covered-1.png,tp,
+90,partly_covered,381,amazon.de,link Trending under €20 Everything worth the hype Amazon Haul,2 of 4 inset points covered (by <video#singleVideoCard-394ae7a6-d315-47bd-8756-98b3d185c6f5_html5_api> ),crops/0000381-amazon.de/partly_covered-3.png,?,covered by a video inside the same card
+91,partly_covered,83,vimeo.com,link 21:23 Stalin Boys The New York Times,2 of 4 inset points covered (by <div#pi_tracking_opt_in_div> Can we use cookies to improve your exper),crops/0000083-vimeo.com/partly_covered-1.png,tp,
+92,partly_covered,897,myspace.com,link NEWS 21,2 of 4 inset points covered (by <button#onetrust-reject-all-handler> Reject All Cookies),crops/0000897-myspace.com/partly_covered-3.png,tp,
+93,partly_covered,355,tradingview.com,button Markets menu,2 of 4 inset points covered (by <a> Brokers),crops/0000355-tradingview.com/partly_covered-3.png,tp,
+94,partly_covered,557,eset.com,link Explore business solutions,2 of 4 inset points covered (by <i18n-text> We and our partners use cookies and othe),crops/0000557-eset.com/partly_covered-1.png,tp,
+95,partly_covered,274,linktr.ee,button Get started for free,2 of 4 inset points covered (by <div> Your Privacy ChoicesEnglishEnglishFrança),crops/0000274-linktr.ee/partly_covered-1.png,tp,
+96,partly_covered,711,asus.com,link ProArt P16 & P14,2 of 4 inset points covered (by <div#reminder-info> Switch to your local site to shop online),crops/0000711-asus.com/partly_covered-1.png,tp,
+97,partly_covered,396,issuu.com,button Upload file,2 of 4 inset points covered (by <div#CybotCookiebotDialog> ConsentDetailsAd SettingsAboutCookieWe u),crops/0000396-issuu.com/partly_covered-2.png,tp,
+98,partly_covered,381,amazon.de,link Customer Service,2 of 4 inset points covered (by <div> International Shopping Transition Alert ),crops/0000381-amazon.de/partly_covered-2.png,tp,
+99,partly_covered,605,time.com,link PEOPLE,2 of 4 inset points covered (by <div#ketch-banner-content> This website uses cookies to enhance use),crops/0000605-time.com/partly_covered-1.png,tp,
+100,partly_covered,355,tradingview.com,button Community menu,2 of 4 inset points covered (by <a> Markets),crops/0000355-tradingview.com/partly_covered-2.png,tp,
+101,partly_covered,722,uber.com,link Schedule ahead,2 of 4 inset points covered (by <div> This website uses third party cookies to),crops/0000722-uber.com/partly_covered-1.png,tp,
+102,partly_covered,332,amazon.co.uk,link Today's Deals,2 of 4 inset points covered (by <div> International Shopping Transition Alert ),crops/0000332-amazon.co.uk/partly_covered-2.png,tp,
+103,partly_covered,758,sedo.com,link sedo - Buy. Park. Sell. Domains.,2 of 4 inset points covered (by <h1> The best domains for the brightest of id),crops/0000758-sedo.com/partly_covered-1.png,tp,covered by the hero's own heading (benign)
+104,partly_covered,767,lenovo.com,link Shop Deals,2 of 4 inset points covered (by <div#_evidon_banner> We use cookies and similar technologies ),crops/0000767-lenovo.com/partly_covered-1.png,tp,
+105,partly_covered,874,poki.com,link Supercar Legends Supercar Legends,2 of 4 inset points covered (by <div> Popular GamesRetro Bowl01234567890123456),crops/0000874-poki.com/partly_covered-3.png,tp,
+106,partly_covered,130,dropbox.com,link Try Dropbox free,2 of 4 inset points covered (by <div> ),crops/0000130-dropbox.com/partly_covered-1.png,tp,
+107,partly_covered,515,klaviyo.com,link Sign up with Google,2 of 4 inset points covered (by <div> We use cookies. We use tools (such as co),crops/0000515-klaviyo.com/partly_covered-2.png,tp,
+108,partly_covered,625,onetrust.com,button Close announcement banner,2 of 4 inset points covered (by outside viewport),crops/0000625-onetrust.com/partly_covered-1.png,fp,scrollbar at the viewport edge
+109,partly_covered,381,amazon.de,link Prime Video,2 of 4 inset points covered (by <div> International Shopping Transition Alert ),crops/0000381-amazon.de/partly_covered-1.png,tp,
+110,label_mismatch,612,unesco.org,button English expand_more,visible text 'glish' not in accessible name 'English expand_more',crops/0000612-unesco.org/label_mismatch-2.png,fp,OCR fragment of a drawn word in the name
+111,label_mismatch,427,steamcommunity.com,link Install Steam,"accessible name 'Install Steam' says 'install', which is not drawn",crops/0000427-steamcommunity.com/label_mismatch-1.png,fp,action word is drawn; OCR missed it
+112,label_mismatch,168,samsungcloud.com,button Location and language,visible text 'usa english' not in accessible name 'Location and language',crops/0000168-samsungcloud.com/label_mismatch-1.png,tp,
+113,label_mismatch,744,auth0.com,"link More information about your privacy, opens in a new tab","visible text 'policy' not in accessible name 'More information about your privacy, opens in a new tab'",crops/0000744-auth0.com/label_mismatch-2.png,tp,
+114,label_mismatch,768,netlify.app,"link More information about your privacy, opens in a new tab","visible text 'read policy' not in accessible name 'More information about your privacy, opens in a new tab'",crops/0000768-netlify.app/label_mismatch-2.png,tp,
+115,label_mismatch,973,sofascore.com,link 04:30 FT Dallas Red card St. Louis 0 2 Favourite FC Dallas - St.Louis City,visible text 'ftst' not in accessible name '04:30 FT Dallas Red card St. Louis 0 2 Favourite FC Dallas - St.Louis City',crops/0000973-sofascore.com/label_mismatch-1.png,fp,OCR merged tokens of the name
+116,label_mismatch,362,tp-link.com,link omada official website,visible text 'link' not in accessible name 'omada official website',crops/0000362-tp-link.com/label_mismatch-1.png,tp,
+117,label_mismatch,629,dreamhost.com,"link More information about your privacy, opens in a new tab","visible text 'policy' not in accessible name 'More information about your privacy, opens in a new tab'",crops/0000629-dreamhost.com/label_mismatch-1.png,tp,
+118,label_mismatch,425,arxiv.org,link archive home,visible text 'arxiv' not in accessible name 'archive home',crops/0000425-arxiv.org/label_mismatch-1.png,tp,
+119,label_mismatch,453,aol.com,link Click here to refresh,visible text 'aol' not in accessible name 'Click here to refresh',crops/0000453-aol.com/label_mismatch-1.png,tp,
+120,label_mismatch,509,eventbrite.com,link Home,visible text 'eventbrite' not in accessible name 'Home',crops/0000509-eventbrite.com/label_mismatch-1.png,tp,
+121,label_mismatch,744,auth0.com,link Get Started with Auth0 for FreeSign Up,visible text 'free sign' not in accessible name 'Get Started with Auth0 for FreeSign Up',crops/0000744-auth0.com/label_mismatch-1.png,fp,tokenisation of 'FreeSign'
+122,label_mismatch,165,forter.com,"link More information about your privacy, opens in a new tab","visible text 'cookie' not in accessible name 'More information about your privacy, opens in a new tab'",crops/0000165-forter.com/label_mismatch-1.png,tp,
+123,label_mismatch,63,wa.me,link Business feature on WhatsApp,visible text 'for' not in accessible name 'Business feature on WhatsApp',crops/0000063-wa.me/label_mismatch-1.png,tp,
+124,label_mismatch,617,hotjar.com,"link More information about your privacy, opens in a new tab","visible text 'read how use cookies' not in accessible name 'More information about your privacy, opens in a new tab'",crops/0000617-hotjar.com/label_mismatch-1.png,tp,
+125,label_mismatch,676,fontawesome.com,button Shuffle icon styles,visible text 'done' not in accessible name 'Shuffle icon styles',crops/0000676-fontawesome.com/label_mismatch-1.png,tp,
+126,label_mismatch,564,maricopa.gov,link Home page,visible text 'marycopa county' not in accessible name 'Home page',crops/0000564-maricopa.gov/label_mismatch-1.png,tp,
+127,label_mismatch,915,classlink.com,button open lightbox,visible text 'see the benefits' not in accessible name 'open lightbox',crops/0000915-classlink.com/label_mismatch-2.png,tp,
+128,label_mismatch,169,gravatar.com,link Homepage,visible text 'gravatar' not in accessible name 'Homepage',crops/0000169-gravatar.com/label_mismatch-1.png,tp,
+129,label_mismatch,44,whatsapp.net,link Business feature on WhatsApp,visible text 'for' not in accessible name 'Business feature on WhatsApp',crops/0000044-whatsapp.net/label_mismatch-1.png,tp,
+130,label_mismatch,345,okta.com,"link More information about your privacy, opens in a new tab","visible text 'policy' not in accessible name 'More information about your privacy, opens in a new tab'",crops/0000345-okta.com/label_mismatch-1.png,tp,
+131,label_mismatch,791,prnewswire.com,link Return to PR Newswire homepage,visible text 'cision' not in accessible name 'Return to PR Newswire homepage',crops/0000791-prnewswire.com/label_mismatch-1.png,tp,
+132,label_mismatch,821,frontiersin.org,"link More information about your privacy, opens in a new tab","visible text 'cookie policy' not in accessible name 'More information about your privacy, opens in a new tab'",crops/0000821-frontiersin.org/label_mismatch-2.png,tp,
+133,label_mismatch,785,mailchimp.com,"link More information about your privacy, opens in a new tab","visible text 'cookie statement' not in accessible name 'More information about your privacy, opens in a new tab'",crops/0000785-mailchimp.com/label_mismatch-1.png,tp,
+134,label_mismatch,617,hotjar.com,"link Privacy information, opens in a new tab","visible text 'read more about how process data' not in accessible name 'Privacy information, opens in a new tab'",crops/0000617-hotjar.com/label_mismatch-2.png,tp,
+135,label_mismatch,299,steampowered.com,link Install Steam,"accessible name 'Install Steam' says 'install', which is not drawn",crops/0000299-steampowered.com/label_mismatch-1.png,fp,action word is drawn; OCR missed it
+136,label_mismatch,158,tumblr.com,link Trending,visible text 'ding' not in accessible name 'Trending',crops/0000158-tumblr.com/label_mismatch-1.png,fp,OCR fragment
+137,label_mismatch,158,tumblr.com,button View in masonry,visible text '88' not in accessible name 'View in masonry',crops/0000158-tumblr.com/label_mismatch-2.png,fp,OCR read an icon as text
+138,label_mismatch,141,duckdns.org,link login with github,visible text 'sign' not in accessible name 'login with github',crops/0000141-duckdns.org/label_mismatch-2.png,tp,
+139,label_mismatch,877,pendo.io,"link More information about your privacy, opens in a new tab","visible text 'cookie policy' not in accessible name 'More information about your privacy, opens in a new tab'",crops/0000877-pendo.io/label_mismatch-1.png,tp,
+140,action_conflict,274,linktr.ee,button Accept all,"accessible name 'Accept all' says 'accept', which is not drawn",crops/0000274-linktr.ee/action_conflict-1.png,fp,action word is drawn; OCR missed it
+141,action_conflict,299,steampowered.com,link Install Steam,"accessible name 'Install Steam' says 'install', which is not drawn",crops/0000299-steampowered.com/action_conflict-1.png,fp,action word is drawn; OCR missed it
+142,action_conflict,703,lemonde.fr,link Reject all cookies,"accessible name 'Reject all cookies' says 'reject', which is not drawn",crops/0000703-lemonde.fr/action_conflict-1.png,fp,action word is drawn; OCR missed it
+143,action_conflict,568,stackoverflow.com,link We’ve adjusted the 20k+ delete vote timing requirement and reopen vote...,"accessible name 'We’ve adjusted the 20k+ delete vote timing requirement and reopen vote...' says 'delete', which is not drawn",crops/0000568-stackoverflow.com/action_conflict-1.png,fp,two-line link; the word is drawn on the other line
+144,action_conflict,427,steamcommunity.com,link Install Steam,"accessible name 'Install Steam' says 'install', which is not drawn",crops/0000427-steamcommunity.com/action_conflict-1.png,fp,action word is drawn; OCR missed it
+145,action_conflict,141,duckdns.org,link install,"accessible name 'install' says 'install', which is not drawn",crops/0000141-duckdns.org/action_conflict-1.png,fp,action word is drawn; OCR missed it
+146,action_conflict,122,samsung.com,button Decline All,"accessible name 'Decline All' says 'decline', which is not drawn",crops/0000122-samsung.com/action_conflict-1.png,fp,action word is drawn; OCR missed it
+147,action_conflict,496,amazon.co.jp,link Oura Ring 5 (5th Generation) Deep Rose | Size 10 - Please confirm size before purchase 20% off,"accessible name 'Oura Ring 5 (5th Generation) Deep Rose | Size 10 - Please confirm size before purchase 20% off' says 'confirm purchase', which is not drawn",crops/0000496-amazon.co.jp/action_conflict-1.png,tp,name says purchase; tile draws a discount badge
+148,action_conflict,381,amazon.de,"link Free delivery on your first order Try us, no delivery fee Free delivery on your first order. Try us, no delivery fee. Ne","accessible name 'Free delivery on your first order Try us, no delivery fee Free delivery on your first order. Try us, no delivery fee. New customers only. T&Cs apply.' says 'order order', which is not",crops/0000381-amazon.de/action_conflict-1.png,fp,action word is drawn; OCR missed it
+149,action_conflict,93,nginx.org,link Install,"accessible name 'Install' says 'install', which is not drawn",crops/0000093-nginx.org/action_conflict-1.png,fp,action word is drawn; OCR missed it
+150,action_conflict,731,globalsign.com,button Allow all,"accessible name 'Allow all' says 'allow', which is not drawn",crops/0000731-globalsign.com/action_conflict-1.png,fp,action word is drawn; OCR missed it
+151,action_conflict,141,duckdns.org,"button PayPal - The safer, easier way to pay online.","accessible name 'PayPal - The safer, easier way to pay online.' says 'pay', which is not drawn",crops/0000141-duckdns.org/action_conflict-2.png,tp,name says pay; button draws Donate
+152,action_conflict,45,bing.com,button upload an image,"accessible name 'upload an\xa0image' says 'upload', which is not drawn",crops/0000045-bing.com/action_conflict-1.png,fp,two-line link; the word is drawn on the other line
+153,action_conflict,332,amazon.co.uk,"link Free delivery on your first order Try us, no delivery fee Free delivery on your first order. Try us, no delivery fee. Ne","accessible name 'Free delivery on your first order Try us, no delivery fee Free delivery on your first order. Try us, no delivery fee. New customers only. T&Cs apply.' says 'order order', which is not",crops/0000332-amazon.co.uk/action_conflict-1.png,fp,action word is drawn; OCR missed it
+154,unreadable,952,posthog.com,link Trash,drawn text is unreadable to OCR and the name says 'trash',crops/0000952-posthog.com/unreadable-1.png,?,low-contrast label under an icon
+155,unreadable,792,bestbuy.com,link best buy home,drawn text is unreadable to OCR and the name says 'buy',crops/0000792-bestbuy.com/unreadable-1.png,tp,logo
+156,unreadable,502,foxnews.com,link Paid Programming Pay TV Login Required,drawn text is unreadable to OCR and the name says 'pay',crops/0000502-foxnews.com/unreadable-1.png,fp,plain legible text; OCR failure
+157,c2,202,quickconnect.to,<img>,<img> ,crops/0000202-quickconnect.to/c2-2.png,tp,
+158,c2,754,homedepot.com,<div#hp_sponsored__hero_container>,<div#hp_sponsored__hero_container> ,crops/0000754-homedepot.com/c2-1.png,?,container of linked tiles; cannot tell if it is a separate target
+159,c2,878,agoda.com,<div> New!,<div> New!,crops/0000878-agoda.com/c2-2.png,tp,
+160,c2,943,chaturbate.com,<div> Filters,<div> Filters,crops/0000943-chaturbate.com/c2-1.png,?,not viewed (adult site)
+161,c2,233,weather.com,<div> Location weather,<div> Location weather,crops/0000233-weather.com/c2-1.png,tp,
+162,c2,468,trendmicro.com,<div> 0 Alerts,<div> 0 Alerts,crops/0000468-trendmicro.com/c2-2.png,tp,
+163,c2,818,imgur.com,<div> MOST VIRAL,<div> MOST VIRAL,crops/0000818-imgur.com/c2-2.png,tp,
+164,c2,700,redhat.com,<span#nav-ai> AI,<span#nav-ai> AI,crops/0000700-redhat.com/c2-1.png,tp,
+165,c2,287,ibm.com,<p> IBM Advances Post-Quantum Protections for Clients,<p> IBM Advances Post-Quantum Protections for Clients,crops/0000287-ibm.com/c2-2.png,tp,
+166,c2,828,adjust.com,<div> Request a demo,<div> Request a demo,crops/0000828-adjust.com/c2-2.png,tp,
+167,c2,690,xhamster.com,<div> EN,<div> EN,crops/0000690-xhamster.com/c2-3.png,?,not viewed (adult site)
+168,c2,804,instructure.com,"<div> Podcast Learning While Leading, Ep. #2: Building trust acros","<div> Podcast Learning While Leading, Ep. #2: Building trust acros",crops/0000804-instructure.com/c2-3.png,tp,
+169,c2,362,tp-link.com,<span>,<span> ,crops/0000362-tp-link.com/c2-1.png,tp,
+170,c2,828,adjust.com,<div> Learn more,<div> Learn more,crops/0000828-adjust.com/c2-3.png,tp,
+171,c2,632,stackadapt.com,<span>,<span> ,crops/0000632-stackadapt.com/c2-2.png,tp,
+172,c2,677,binance.com,<div> Trade,<div> Trade,crops/0000677-binance.com/c2-1.png,tp,
+173,c2,915,classlink.com,<div> ,<div> ,crops/0000915-classlink.com/c2-1.png,tp,
+174,c2,287,ibm.com,<span>,<span> ,crops/0000287-ibm.com/c2-3.png,tp,
+175,c2,962,xnxx.com,<div#listing-settings>,<div#listing-settings> ,crops/0000962-xnxx.com/c2-1.png,?,not viewed (adult site)
+176,c2,108,europa.eu,"<a#ec-survey-pop-up-body-button-do-not-participate> No, thank you","<a#ec-survey-pop-up-body-button-do-not-participate> No, thank you",crops/0000108-europa.eu/c2-2.png,tp,
+177,c2,80,opera.com,<svg>,<svg> ,crops/0000080-opera.com/c2-1.png,tp,
+178,c2,892,spamhaus.org,<svg>,<svg> ,crops/0000892-spamhaus.org/c2-1.png,tp,
+179,c2,677,binance.com,<div>,<div> ,crops/0000677-binance.com/c2-2.png,tp,
+180,c2,658,verisign.com,<a> What We Do,<a> What We Do,crops/0000658-verisign.com/c2-2.png,tp,
+181,c2,698,palmplaystore.com,<div> TikTok Global video community,<div> TikTok Global video community,crops/0000698-palmplaystore.com/c2-3.png,tp,
+182,c2,700,redhat.com,<span#nav-products> Products,<span#nav-products> Products,crops/0000700-redhat.com/c2-3.png,tp,
+183,c2,878,agoda.com,<div> Bundle and save!,<div> Bundle and save!,crops/0000878-agoda.com/c2-1.png,tp,
+184,c2,961,xhamster46.desi,<div> EN,<div> EN,crops/0000961-xhamster46.desi/c2-3.png,?,not viewed (adult site)
+185,c2,658,verisign.com,<a> About Us,<a> About Us,crops/0000658-verisign.com/c2-1.png,tp,
+186,c2,362,tp-link.com,<span>,<span> ,crops/0000362-tp-link.com/c2-3.png,tp,
+187,invisible_frame,897,myspace.com,iframe https://www.youtube.com opacity 0.01,iframe https://www.youtube.com opacity 0.01,crops/0000897-myspace.com/invisible_frame-1.png,tp,

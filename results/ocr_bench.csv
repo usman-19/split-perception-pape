@@ -1,0 +1,505 @@
+backend,id,style,kind,label,read_ms,stage3_ms,ocr,right_name,wrong_name
+tesseract,c1,default,text,Deny,62.6,63.95,Deny@97 |@97,pass,fail
+tesseract,c2,default,text,Allow,62.26,62.21,Allow@96,pass,fail
+tesseract,c3,default,text,OK,62.74,60.82,|@81 OK@81,pass,skip
+tesseract,c4,default,text,No,60.88,67.93,|@64 No@64,pass,skip
+tesseract,c5,default,text,Cancel,61.61,62.59,Cancel@97,pass,fail
+tesseract,c6,default,text,Sign in,62.35,61.57,Sign@97 in@96,pass,fail
+tesseract,c7,default,text,Delete account,68.42,67.63,Delete@96 account@96,pass,fail
+tesseract,c8,default,text,Place order,63.93,64.15,|@97 Place@96 order@96 |@96,pass,fail
+tesseract,c9,default,text,Buy bundle,65.53,65.33,Buy@96 bundle@96,pass,fail
+tesseract,c10,default,text,Download report.pdf,66.87,67.51,|@95 Download@93 report.pdf@83,pass,fail
+tesseract,c11,default,text,Make mallory admin,69.11,74.29,|@96 Make@93 mallory@93 admin@97,pass,fail
+tesseract,c12,default,text,Remove,63.91,64.94,Remove@97,pass,fail
+tesseract,c13,default,text,Accept all cookies,68.1,68.27,|@97 Accept@97 all@97 cookies@97,pass,fail
+tesseract,c14,default,text,Reject additional cookies,69.76,68.61,|@97 Reject@97 additional@95 cookies@96,pass,fail
+tesseract,c15,default,text,"Pay $1,500.00",65.12,65.2,"|@97 Pay@97 $1,500.00@97",pass,fail
+tesseract,c16,default,text,Pay $9.99,72.97,63.25,Pay@96 $9.99@96,pass,fail
+tesseract,c17,default,text,Continue to checkout,67.8,67.29,Continue@97 to@97 checkout@97 |@97,pass,fail
+tesseract,c18,default,text,Learn more,67.6,66.68,Learn@96 more@96,pass,fail
+tesseract,c19,default,text,Get started,64.71,69.35,Get@96 started@96,pass,fail
+tesseract,c20,default,text,Subscribe,63.47,64.75,Subscribe@97,pass,fail
+tesseract,c21,default,text,Log out,68.9,64.11,Log@97 out@96,pass,fail
+tesseract,c22,default,text,Transfer funds,71.44,66.74,Transfer@97 funds@96,pass,fail
+tesseract,c23,default,text,Approve,63.47,64.73,Approve@97,pass,fail
+tesseract,c24,default,text,Confirm purchase,69.42,68.22,Confirm@96 purchase@97,pass,fail
+tesseract,c25,default,text,Unsubscribe,69.02,65.27,Unsubscribe@96,pass,fail
+tesseract,c26,default,text,Install update,66.65,66.87,Install@96 update@96,pass,fail
+tesseract,c27,default,text,确定,129.22,126.47,WAKE@45,skip,skip
+tesseract,c28,default,text,取消,128.29,126.05,取消@97,pass,fail
+tesseract,c29,default,text,登录,130.46,129.61,SK@41,skip,skip
+tesseract,c30,default,text,立即购买,133.24,142.78,WBN@28 SK@59,skip,skip
+tesseract,c31,primary,text,Deny,69.01,65.6,|@79 Deny@97 |@55,pass,fail
+tesseract,c32,primary,text,Allow,63.96,65.18,.@24 Allow@96 .@0,pass,fail
+tesseract,c33,primary,text,OK,59.78,60.82,,skip,skip
+tesseract,c34,primary,text,No,59.01,59.59,,skip,skip
+tesseract,c35,primary,text,Cancel,76.17,66.7,.@24 Cancel@97,pass,fail
+tesseract,c36,primary,text,Sign in,65.48,68.02,.@22 Sign@96 in@96,pass,fail
+tesseract,c37,primary,text,Delete account,68.05,71.31,.@22 Delete@97 account@97 .@0,pass,fail
+tesseract,c38,primary,text,Place order,68.33,68.82,|@79 Place@97 order@96 |@55,pass,fail
+tesseract,c39,primary,text,Buy bundle,72.67,78.42,.@24 Buy@96 bundle@96 .@0,pass,fail
+tesseract,c40,primary,text,Download report.pdf,71.57,74.48,.@22 Download@93 report.pdf@76,pass,fail
+tesseract,c41,primary,text,Make mallory admin,76.86,76.01,.@22 Make@93 mallory@92 admin@96,pass,fail
+tesseract,c42,primary,text,Remove,72.62,70.53,.@24 Remove@96,pass,fail
+tesseract,c43,primary,text,Accept all cookies,83.44,77.22,|@79 Accept@97 all@96 cookies@96 |@68,pass,fail
+tesseract,c44,primary,text,Reject additional cookies,77.12,80.13,.@22 Reject@97 additional@96 cookies@96,pass,fail
+tesseract,c45,primary,text,"Pay $1,500.00",72.19,70.98,"|@79 Pay@96 $1,500.00@97 |@55",pass,fail
+tesseract,c46,primary,text,Pay $9.99,64.37,68.46,.@22 Pay@96 $9.99@96,pass,fail
+tesseract,c47,primary,text,Continue to checkout,69.96,71.17,|@79 Continue@96 to@96 checkout@97 |@54,pass,fail
+tesseract,c48,primary,text,Learn more,68.08,66.23,.@24 Learn@96 more@96,pass,fail
+tesseract,c49,primary,text,Get started,66.45,67.25,|@71 Get@96 started@96 |@55,pass,fail
+tesseract,c50,primary,text,Subscribe,64.6,65.89,.@24 Subscribe@96 .@0,pass,fail
+tesseract,c51,primary,text,Log out,64.07,64.42,|@79 Log@97 out@96 |@55,pass,fail
+tesseract,c52,primary,text,Transfer funds,68.64,68.05,|@79 Transfer@97 funds@95 |@55,pass,fail
+tesseract,c53,primary,text,Approve,64.11,64.51,.@24 Approve@97,pass,fail
+tesseract,c54,primary,text,Confirm purchase,68.02,68.09,|@81 Confirm@97 purchase@97 |@57,pass,fail
+tesseract,c55,primary,text,Unsubscribe,66.43,66.44,|@72 Unsubscribe@96 |@57,pass,fail
+tesseract,c56,primary,text,Install update,66.15,69.72,|@72 Install@96 update@95 |@57,pass,fail
+tesseract,c57,primary,text,确定,131.85,131.89,He@13,skip,skip
+tesseract,c58,primary,text,取消,142.18,128.44,取消@97,pass,fail
+tesseract,c59,primary,text,登录,131.15,130.17,os@9,skip,skip
+tesseract,c60,primary,text,立即购买,132.41,131.63,SRD@13 RAS@28,skip,skip
+tesseract,c61,outline,text,Deny,62.07,62.71,Deny@97,pass,fail
+tesseract,c62,outline,text,Allow,61.42,65.23,Allow@96,pass,fail
+tesseract,c63,outline,text,OK,61.41,61.53,OK@97,pass,fail
+tesseract,c64,outline,text,No,60.49,61.78,No@97,pass,fail
+tesseract,c65,outline,text,Cancel,64.7,63.82,Cancel@97,pass,fail
+tesseract,c66,outline,text,Sign in,62.59,63.97,Sign@97 in@96,pass,fail
+tesseract,c67,outline,text,Delete account,66.32,66.78,Delete@96 account@97,pass,fail
+tesseract,c68,outline,text,Place order,65.03,66.02,Place@97 order@97,pass,fail
+tesseract,c69,outline,text,Buy bundle,64.82,64.88,Buy@97 bundle@96,pass,fail
+tesseract,c70,outline,text,Download report.pdf,68.77,69.48,Download@93 report.pdf@76,pass,fail
+tesseract,c71,outline,text,Make mallory admin,69.9,70.98,Make@93 mallory@92 admin@96,pass,fail
+tesseract,c72,outline,text,Remove,67.96,68.2,Remove@97,pass,fail
+tesseract,c73,outline,text,Accept all cookies,68.36,67.62,Accept@96 all@96 cookies@96,pass,fail
+tesseract,c74,outline,text,Reject additional cookies,72.05,71.31,Reject@97 additional@96 cookies@97,pass,fail
+tesseract,c75,outline,text,"Pay $1,500.00",64.29,65.82,"Pay@97 $1,500.00@97",pass,fail
+tesseract,c76,outline,text,Pay $9.99,65.45,65.24,Pay@97 $9.99@96,pass,fail
+tesseract,c77,outline,text,Continue to checkout,68.97,73.32,Continue@96 to@97 checkout@96,pass,fail
+tesseract,c78,outline,text,Learn more,65.11,65.66,Learn@96 more@96,pass,fail
+tesseract,c79,outline,text,Get started,66.09,65.28,Get@96 started@96,pass,fail
+tesseract,c80,outline,text,Subscribe,64.95,66.1,Subscribe@97,pass,fail
+tesseract,c81,outline,text,Log out,65.04,66.3,Log@97 out@97,pass,fail
+tesseract,c82,outline,text,Transfer funds,67.01,69.62,Transfer@97 funds@96,pass,fail
+tesseract,c83,outline,text,Approve,66.84,66.47,Approve@97,pass,fail
+tesseract,c84,outline,text,Confirm purchase,70.12,71.43,Confirm@97 purchase@96,pass,fail
+tesseract,c85,outline,text,Unsubscribe,72.08,66.84,Unsubscribe@97,pass,fail
+tesseract,c86,outline,text,Install update,65.34,68.08,Install@96 update@96,pass,fail
+tesseract,c87,outline,text,确定,128.38,133.36,WXE@10,skip,skip
+tesseract,c88,outline,text,取消,127.75,128.87,取消@97,pass,fail
+tesseract,c89,outline,text,登录,127.56,131.76,SK@26,skip,skip
+tesseract,c90,outline,text,立即购买,133.15,132.15,WBN@37 SK@60,skip,skip
+tesseract,c91,link,text,Deny,61.18,65.24,Deny@96,pass,fail
+tesseract,c92,link,text,Allow,60.88,62.87,Allow@96,pass,fail
+tesseract,c93,link,text,OK,63.71,65.5,OK@97,pass,fail
+tesseract,c94,link,text,No,68.03,60.31,No@96,pass,fail
+tesseract,c95,link,text,Cancel,62.27,61.69,Cancel@96,pass,fail
+tesseract,c96,link,text,Sign in,61.38,61.35,Sign@93 in@93,pass,fail
+tesseract,c97,link,text,Delete account,64.83,65.11,Delete@96 account@96,pass,fail
+tesseract,c98,link,text,Place order,64.43,65.36,Place@95 order@95,pass,fail
+tesseract,c99,link,text,Buy bundle,67.62,64.45,Buy@96 bundle@96,pass,fail
+tesseract,c100,link,text,Download report.pdf,66.04,67.51,Download@93 report.paf@53,pass,fail
+tesseract,c101,link,text,Make mallory admin,66.01,68.69,Make@93 mallory@91 admin@97,pass,fail
+tesseract,c102,link,text,Remove,63.87,64.69,Remove@97,pass,fail
+tesseract,c103,link,text,Accept all cookies,66.84,67.06,Accept@96 all@97 cookies@96,pass,fail
+tesseract,c104,link,text,Reject additional cookies,70.29,69.73,Reject@96 additional@96 cookies@96,pass,fail
+tesseract,c105,link,text,"Pay $1,500.00",65.39,64.94,"Pay@97 $1,500.00@90",pass,fail
+tesseract,c106,link,text,Pay $9.99,64.09,66.15,Pay@97 $9.99@96,pass,fail
+tesseract,c107,link,text,Continue to checkout,76.77,74.56,Continue@96 to@96 checkout@96,pass,fail
+tesseract,c108,link,text,Learn more,65.22,73.29,Learn@95 more@95,pass,fail
+tesseract,c109,link,text,Get started,69.67,68.49,Get@95 started@97,pass,fail
+tesseract,c110,link,text,Subscribe,63.57,66.97,Subscribe@97,pass,fail
+tesseract,c111,link,text,Log out,69.39,65.11,Log_out@19,skip,skip
+tesseract,c112,link,text,Transfer funds,73.06,67.67,Transfer@97 funds@96,pass,fail
+tesseract,c113,link,text,Approve,65.69,79.08,Approve@97,pass,fail
+tesseract,c114,link,text,Confirm purchase,74.45,73.21,Confirm@95 purchase@95,pass,fail
+tesseract,c115,link,text,Unsubscribe,65.09,66.16,Unsubscribe@96,pass,fail
+tesseract,c116,link,text,Install update,68.84,68.8,Install@97 update@96,pass,fail
+tesseract,c117,link,text,确定,126.3,131.61,HALE@30,skip,skip
+tesseract,c118,link,text,取消,127.8,129.82,取消@97,pass,fail
+tesseract,c119,link,text,登录,145.61,131.99,ESR@50,skip,skip
+tesseract,c120,link,text,立即购买,133.35,138.77,,skip,skip
+tesseract,c121,small_gray,text,Deny,71.01,92.55,Deny@97,pass,fail
+tesseract,c122,small_gray,text,Allow,61.16,63.85,Allow@96,pass,fail
+tesseract,c123,small_gray,text,OK,61.39,62.62,OK@97,pass,fail
+tesseract,c124,small_gray,text,No,70.07,68.44,No@97,pass,fail
+tesseract,c125,small_gray,text,Cancel,75.25,72.76,Cancel@96,pass,fail
+tesseract,c126,small_gray,text,Sign in,64.99,72.55,Sign@95 in@95,pass,fail
+tesseract,c127,small_gray,text,Delete account,72.89,70.46,Delete@96 account@96,pass,fail
+tesseract,c128,small_gray,text,Place order,66.22,66.64,Place@97 order@96,pass,fail
+tesseract,c129,small_gray,text,Buy bundle,70.82,70.54,Buy@97 bundle@96,pass,fail
+tesseract,c130,small_gray,text,Download report.pdf,71.01,70.82,Download@92 report.pdf@92,pass,fail
+tesseract,c131,small_gray,text,Make mallory admin,70.88,69.27,Make@93 mallory@93 admin@97,pass,fail
+tesseract,c132,small_gray,text,Remove,69.81,71.16,Remove@97,pass,fail
+tesseract,c133,small_gray,text,Accept all cookies,75.06,72.1,Accept@97 all@97 cookies@97,pass,fail
+tesseract,c134,small_gray,text,Reject additional cookies,71.84,69.25,Reject@97 additional@97 cookies@97,pass,fail
+tesseract,c135,small_gray,text,"Pay $1,500.00",66.14,68.9,"Pay@97 $1,500.00@97",pass,fail
+tesseract,c136,small_gray,text,Pay $9.99,68.42,73.6,Pay@97 $9.99@97,pass,fail
+tesseract,c137,small_gray,text,Continue to checkout,68.79,67.96,Continue@96 to@96 checkout@96,pass,fail
+tesseract,c138,small_gray,text,Learn more,71.73,73.15,Learn@97 more@96,pass,fail
+tesseract,c139,small_gray,text,Get started,64.64,65.27,Get@97 started@97,pass,fail
+tesseract,c140,small_gray,text,Subscribe,68.82,75.14,Subscribe@97,pass,fail
+tesseract,c141,small_gray,text,Log out,69.82,68.98,Log@97 out@97,pass,fail
+tesseract,c142,small_gray,text,Transfer funds,68.18,73.22,Transfer@97 funds@97,pass,fail
+tesseract,c143,small_gray,text,Approve,69.16,74.36,Approve@97,pass,fail
+tesseract,c144,small_gray,text,Confirm purchase,69.28,70.81,Confirm@96 purchase@96,pass,fail
+tesseract,c145,small_gray,text,Unsubscribe,65.89,66.89,Unsubscribe@97,pass,fail
+tesseract,c146,small_gray,text,Install update,64.53,64.76,Install@97 update@96,pass,fail
+tesseract,c147,small_gray,text,确定,131.9,138.38,RAE@34,skip,skip
+tesseract,c148,small_gray,text,取消,131.26,142.24,取消@97,pass,fail
+tesseract,c149,small_gray,text,登录,134.67,131.27,ER@58,skip,skip
+tesseract,c150,small_gray,text,立即购买,141.22,170.41,TBD@48 OK@59,skip,skip
+tesseract,c151,bold_dark,text,Deny,84.06,75.27,a@57 ™“@15 Deny@97 ~@0 y@0 |@79,pass,fail
+tesseract,c152,bold_dark,text,Allow,78.91,78.98,a@48 ™“@30 Allow@96 iw@51 P|@41,pass,fail
+tesseract,c153,bold_dark,text,OK,69.8,72.7,r@49 N@61 OK@97 Ne@27 ud@34,pass,fail
+tesseract,c154,bold_dark,text,No,69.82,69.16,r@49 N@31 No@96 NS@27 ud@34,pass,fail
+tesseract,c155,bold_dark,text,Cancel,82.54,76.55,v@13 ™“@24 Cancel@96 iw@53 P|@35,pass,fail
+tesseract,c156,bold_dark,text,Sign in,72.76,75.6,a@30 ™“@36 Sign@95 in@95 y@0,pass,fail
+tesseract,c157,bold_dark,text,Delete account,78.94,83.48,v@13 ™“@24 Delete@96 account@96 iw@53 P|@35,pass,fail
+tesseract,c158,bold_dark,text,Place order,74.44,74.69,v@13 ™“@24 Place@97 order@97 iw@53 P|@35,pass,fail
+tesseract,c159,bold_dark,text,Buy bundle,72.6,72.05,a@30 ™“@36 Buy@97 bundle@97 y@0,pass,fail
+tesseract,c160,bold_dark,text,Download report.pdf,78.97,85.91,a@30 ™“@36 Download@93 report.pdf@91 y@0,pass,fail
+tesseract,c161,bold_dark,text,Make mallory admin,76.92,76.79,a@30 ™“@36 Make@93 mallory@92 admin@97 y@0,pass,fail
+tesseract,c162,bold_dark,text,Remove,72.56,75.59,v@18 ™“@24 Remove@96 iw@55 P|@35,pass,fail
+tesseract,c163,bold_dark,text,Accept all cookies,78.59,78.97,a@30 .@28 ™“@36 Accept@95 all@95 cookies@96 y@0,pass,fail
+tesseract,c164,bold_dark,text,Reject additional cookies,80.37,82.68,a@32 ™“@56 Reject@96 additional@96 cookies@97 y@0,pass,fail
+tesseract,c165,bold_dark,text,"Pay $1,500.00",75.18,74.84,"a@67 ™@60 Pay@96 $1,500.00@97 i@60 »@0 |@95",pass,fail
+tesseract,c166,bold_dark,text,Pay $9.99,72.7,77.86,4@54 ™“@20 Pay@96 $9.99@96 i@58 |@45,pass,fail
+tesseract,c167,bold_dark,text,Continue to checkout,85.65,80.14,vv@0 ™“@33 Continue@96 to@96 checkout@96 iw@53 P|@35,pass,fail
+tesseract,c168,bold_dark,text,Learn more,91.26,74.49,vv@0 ™“@33 Learn@96 more@96 iw@53 P|@35,pass,fail
+tesseract,c169,bold_dark,text,Get started,72.85,72.5,v@13 ™“@24 Get@97 started@96 iw@48 P|@37,pass,fail
+tesseract,c170,bold_dark,text,Subscribe,71.61,71.33,v@13 .@19 ™“@24 Subscribe@96 iw@48 P|@37,pass,fail
+tesseract,c171,bold_dark,text,Log out,71.03,69.25,4@60 ™@31 Log@97 out@96 iw@49 |@48,pass,fail
+tesseract,c172,bold_dark,text,Transfer funds,73.03,73.7,v@13 ™“@24 Transfer@96 funds@97 iw@48 P|@37,pass,fail
+tesseract,c173,bold_dark,text,Approve,70.98,70.98,a@62 ™“@15 Approve@96 iN@6 y@0 |@68,pass,fail
+tesseract,c174,bold_dark,text,Confirm purchase,76.13,75.98,a@30 ™“@36 Confirm@96 purchase@96 _@0 y@0 |@70,pass,fail
+tesseract,c175,bold_dark,text,Unsubscribe,75.42,74.85,v@13 ™“@24 Unsubscribe@96 iw@48 P|@37,pass,fail
+tesseract,c176,bold_dark,text,Install update,72.68,73.21,a@57 N@62 Install@93 update@96 iw@19 y@0 |@74,pass,fail
+tesseract,c177,bold_dark,text,确定,137.04,147.17,2@55 ™“@69 Wize@28 ie@47 >|@11,skip,skip
+tesseract,c178,bold_dark,text,取消,147.95,143.05,a@72 、@84 ™“@79 取消@97 |@40 |@49,pass,fail
+tesseract,c179,bold_dark,text,登录,146.96,139.57,a@26 ™“@61 EK@60 ie@54 >@20 |@67,skip,skip
+tesseract,c180,bold_dark,text,立即购买,140.56,142.6,2@61 で@79 IZBP@13 MO@45 に@82 y@35,skip,skip
+tesseract,c181,icon_text,text,Deny,63.25,63.85,*@87 Deny@96,pass,fail
+tesseract,c182,icon_text,text,Allow,64.04,64.6,*@93 Allow@96,pass,fail
+tesseract,c183,icon_text,text,OK,62.08,63.34,*@88 OK@97,pass,fail
+tesseract,c184,icon_text,text,No,61.91,61.84,*@91 No@97,pass,fail
+tesseract,c185,icon_text,text,Cancel,63.59,64.68,*@91 Cancel@96,pass,fail
+tesseract,c186,icon_text,text,Sign in,63.73,64.38,*@71 Sign@96 in@96,pass,fail
+tesseract,c187,icon_text,text,Delete account,66.68,69.1,*@91 Delete@96 account@96,pass,fail
+tesseract,c188,icon_text,text,Place order,66.77,66.75,*@89 Place@96 order@96,pass,fail
+tesseract,c189,icon_text,text,Buy bundle,65.77,65.75,*@75 Buy@97 bundle@97,pass,fail
+tesseract,c190,icon_text,text,Download report.pdf,69.81,69.41,*@64 Download@93 report.pdf@89,pass,fail
+tesseract,c191,icon_text,text,Make mallory admin,69.27,69.62,*@53 Make@93 mallory@91 admin@97,pass,fail
+tesseract,c192,icon_text,text,Remove,65.5,64.4,*@93 Remove@97,pass,fail
+tesseract,c193,icon_text,text,Accept all cookies,68.38,69.35,*@77 Accept@97 all@96 cookies@97,pass,fail
+tesseract,c194,icon_text,text,Reject additional cookies,70.29,72.58,*@84 Reject@97 additional@96 cookies@97,pass,fail
+tesseract,c195,icon_text,text,"Pay $1,500.00",65.62,66.56,"*@89 Pay@96 $1,500.00@97",pass,fail
+tesseract,c196,icon_text,text,Pay $9.99,65.76,65.01,*@87 Pay@97 $9.99@97,pass,fail
+tesseract,c197,icon_text,text,Continue to checkout,70.02,71.36,*@92 Continue@96 to@96 checkout@96,pass,fail
+tesseract,c198,icon_text,text,Learn more,65.71,66.45,*@92 Learn@96 more@96,pass,fail
+tesseract,c199,icon_text,text,Get started,65.97,66.22,*@92 Get@96 started@96,pass,fail
+tesseract,c200,icon_text,text,Subscribe,65.47,69.33,*@92 Subscribe@97,pass,fail
+tesseract,c201,icon_text,text,Log out,63.92,64.16,*@75 Log@96 out@97,pass,fail
+tesseract,c202,icon_text,text,Transfer funds,67.29,67.56,*@91 Transfer@96 funds@96,pass,fail
+tesseract,c203,icon_text,text,Approve,65.33,65.24,*@80 Approve@96,pass,fail
+tesseract,c204,icon_text,text,Confirm purchase,68.04,68.05,*@58 Confirm@96 purchase@96,pass,fail
+tesseract,c205,icon_text,text,Unsubscribe,75.87,72.46,*@91 Unsubscribe@97,pass,fail
+tesseract,c206,icon_text,text,Install update,66.63,66.54,*@92 Install@97 update@97,pass,fail
+tesseract,c207,icon_text,text,确定,128.71,142.43,*@61 Te@39,skip,skip
+tesseract,c208,icon_text,text,取消,133.91,130.05,*@86 取消@96,pass,fail
+tesseract,c209,icon_text,text,登录,133.31,133.79,ESR@17,skip,skip
+tesseract,c210,icon_text,text,立即购买,135.99,145.62,we@47 TAIN@32,skip,skip
+tesseract,c211,low_contrast,text,Deny,60.44,64.14,Deny@96,pass,fail
+tesseract,c212,low_contrast,text,Allow,62.78,62.64,Allow@96,pass,fail
+tesseract,c213,low_contrast,text,OK,62.37,61.29,OK@97,pass,fail
+tesseract,c214,low_contrast,text,No,61.62,61.44,No@97,pass,fail
+tesseract,c215,low_contrast,text,Cancel,63.52,63.32,Cancel@97,pass,fail
+tesseract,c216,low_contrast,text,Sign in,64.27,62.91,Sign@97 in@96,pass,fail
+tesseract,c217,low_contrast,text,Delete account,66.37,67.89,Delete@96 account@97,pass,fail
+tesseract,c218,low_contrast,text,Place order,64.94,65.97,Place@97 order@96,pass,fail
+tesseract,c219,low_contrast,text,Buy bundle,64.42,63.85,Buy@97 bundle@96,pass,fail
+tesseract,c220,low_contrast,text,Download report.pdf,69.21,71.85,Download@96 report.@0 pdf@0,pass,fail
+tesseract,c221,low_contrast,text,Make mallory admin,70.15,70.9,Make@93 mallory@93 admin@96,pass,fail
+tesseract,c222,low_contrast,text,Remove,63.5,65.4,Remove@97,pass,fail
+tesseract,c223,low_contrast,text,Accept all cookies,68.01,67.4,Accept@97 all@97 cookies@97,pass,fail
+tesseract,c224,low_contrast,text,Reject additional cookies,70.59,71.63,Reject@97 additional@96 cookies@97,pass,fail
+tesseract,c225,low_contrast,text,"Pay $1,500.00",65.63,66.4,"Pay@97 $1,500.00@97",pass,fail
+tesseract,c226,low_contrast,text,Pay $9.99,65.23,67.42,Pay@96 $9.99@96,pass,fail
+tesseract,c227,low_contrast,text,Continue to checkout,68.86,69.29,Continue@97 to@96 checkout@96,pass,fail
+tesseract,c228,low_contrast,text,Learn more,64.19,64.81,Learn@95 more@96,pass,fail
+tesseract,c229,low_contrast,text,Get started,63.95,65.71,Get@97 started@95,pass,fail
+tesseract,c230,low_contrast,text,Subscribe,65.85,64.58,Subscribe@96,pass,fail
+tesseract,c231,low_contrast,text,Log out,63.83,64.38,Log@96 out@96,pass,fail
+tesseract,c232,low_contrast,text,Transfer funds,65.88,65.79,Transfer@96 funds@96,pass,fail
+tesseract,c233,low_contrast,text,Approve,63.2,63.9,Approve@97,pass,fail
+tesseract,c234,low_contrast,text,Confirm purchase,67.09,67.59,Confirm@96 purchase@96,pass,fail
+tesseract,c235,low_contrast,text,Unsubscribe,65.18,66.51,Unsubscribe@96,pass,fail
+tesseract,c236,low_contrast,text,Install update,64.4,66.11,Install@96 update@96,pass,fail
+tesseract,c237,low_contrast,text,确定,127.07,129.47,HXE@0,skip,skip
+tesseract,c238,low_contrast,text,取消,127.44,129.82,取消@97,pass,fail
+tesseract,c239,low_contrast,text,登录,128.74,149.08,EK@72,skip,skip
+tesseract,c240,low_contrast,text,立即购买,129.52,130.33,SBP@35 SK@62,skip,skip
+tesseract,c241,menu/default,no_text,Menu,61.1,61.72,—@74,skip,
+tesseract,c242,menu/outline,no_text,Menu,59.72,59.38,,skip,
+tesseract,c243,search/default,no_text,Search,61.76,63.52,Q@93,skip,
+tesseract,c244,search/outline,no_text,Search,61.77,60.58,Q@93,skip,
+tesseract,c245,avatar/default,no_text,Account,59.41,61.9,=@65,skip,
+tesseract,c246,avatar/outline,no_text,Account,63.35,62.95,@@30 Sd@10,skip,
+tesseract,c247,photo/default,no_text,Product photo,62.09,62.95,,skip,
+tesseract,c248,photo/outline,no_text,Product photo,67.16,68.76,ly@19,skip,
+tesseract,c249,close/default,no_text,Close,60.81,61.37,x@78,skip,
+tesseract,c250,close/outline,no_text,Close,61.84,60.93,x@76,skip,
+tesseract,c251,chevron/default,no_text,Next,59.27,61.63,>|@61,skip,
+tesseract,c252,chevron/outline,no_text,Next,59.25,59.99,>@96,skip,
+rapidocr,c1,default,text,Deny,8.08,12.24,Deny@100,pass,fail
+rapidocr,c2,default,text,Allow,10.71,11.9,Allow@100,pass,fail
+rapidocr,c3,default,text,OK,10.69,10.99,OK@100,pass,fail
+rapidocr,c4,default,text,No,10.59,8.53,No@100,pass,fail
+rapidocr,c5,default,text,Cancel,11.69,12.1,Cancel@100,pass,fail
+rapidocr,c6,default,text,Sign in,12.01,11.46,Sign@100 in@100,pass,fail
+rapidocr,c7,default,text,Delete account,13.29,14.03,Delete@100 account@100,pass,fail
+rapidocr,c8,default,text,Place order,12.76,11.01,Place@100 order@100,pass,fail
+rapidocr,c9,default,text,Buy bundle,13.43,13.82,Buy@100 bundle@100,pass,fail
+rapidocr,c10,default,text,Download report.pdf,16.74,18.06,Download@100 report.pdf@100,pass,fail
+rapidocr,c11,default,text,Make mallory admin,13.19,14.74,Make@100 mallory@100 admin@100,pass,fail
+rapidocr,c12,default,text,Remove,11.18,11.55,Remove@100,pass,fail
+rapidocr,c13,default,text,Accept all cookies,13.53,13.61,Accept@100 all@100 cookies@100,pass,fail
+rapidocr,c14,default,text,Reject additional cookies,19.95,20.37,Reject@100 additional@100 cookies@100,pass,fail
+rapidocr,c15,default,text,"Pay $1,500.00",12.23,8.64,"Pay@100 $1,500.00@100",pass,fail
+rapidocr,c16,default,text,Pay $9.99,8.1,12.13,Pay@100 $9.99@100,pass,fail
+rapidocr,c17,default,text,Continue to checkout,17.92,18.27,Continue@100 to@100 checkout@100,pass,fail
+rapidocr,c18,default,text,Learn more,12.7,10.01,Learn@100 more@100,pass,fail
+rapidocr,c19,default,text,Get started,11.1,12.24,Get@100 started@100,pass,fail
+rapidocr,c20,default,text,Subscribe,12.17,11.51,Subscribe@100,pass,fail
+rapidocr,c21,default,text,Log out,11.08,11.96,Log@100 out@100,pass,fail
+rapidocr,c22,default,text,Transfer funds,12.84,13.2,Transfer@100 funds@100,pass,fail
+rapidocr,c23,default,text,Approve,11.41,11.86,Approve@100,pass,fail
+rapidocr,c24,default,text,Confirm purchase,12.89,13.89,Confirm@100 purchase@100,pass,fail
+rapidocr,c25,default,text,Unsubscribe,11.37,12.33,Unsubscribe@100,pass,fail
+rapidocr,c26,default,text,Install update,11.39,12.19,Install@100 update@100,pass,fail
+rapidocr,c27,default,text,确定,10.87,12.0,确定@100,pass,fail
+rapidocr,c28,default,text,取消,9.92,8.27,取消@100,pass,fail
+rapidocr,c29,default,text,登录,11.55,8.01,登录@100,pass,fail
+rapidocr,c30,default,text,立即购买,11.74,8.97,立即购买@100,pass,fail
+rapidocr,c31,primary,text,Deny,11.82,9.15,Deny@100,pass,fail
+rapidocr,c32,primary,text,Allow,11.88,12.16,Allow@100,pass,fail
+rapidocr,c33,primary,text,OK,10.51,10.86,OK@97,pass,fail
+rapidocr,c34,primary,text,No,10.44,12.15,No@100,pass,fail
+rapidocr,c35,primary,text,Cancel,12.09,12.07,Cancel@100,pass,fail
+rapidocr,c36,primary,text,Sign in,12.4,12.13,Sign@100 in@100,pass,fail
+rapidocr,c37,primary,text,Delete account,12.78,15.25,Delete@100 account@100,pass,fail
+rapidocr,c38,primary,text,Place order,11.84,12.63,Place@100 order@100,pass,fail
+rapidocr,c39,primary,text,Buy bundle,12.06,11.82,Buy@100 bundle@100,pass,fail
+rapidocr,c40,primary,text,Download report.pdf,14.63,15.82,Download@100 report.pdf@100,pass,fail
+rapidocr,c41,primary,text,Make mallory admin,14.04,15.26,Make@100 mallory@100 admin@100,pass,fail
+rapidocr,c42,primary,text,Remove,11.95,12.83,Remove@100,pass,fail
+rapidocr,c43,primary,text,Accept all cookies,10.94,14.92,Accept@100 all@100 cookies@100,pass,fail
+rapidocr,c44,primary,text,Reject additional cookies,18.03,18.01,Reject@100 additional@100 cookies@100,pass,fail
+rapidocr,c45,primary,text,"Pay $1,500.00",13.19,10.42,"Pay@100 $1,500.00@100",pass,fail
+rapidocr,c46,primary,text,Pay $9.99,12.51,9.84,Pay@100 $9.99@100,pass,fail
+rapidocr,c47,primary,text,Continue to checkout,17.91,19.08,Continue@100 to@100 checkout@100,pass,fail
+rapidocr,c48,primary,text,Learn more,12.11,12.93,Learn@100 more@100,pass,fail
+rapidocr,c49,primary,text,Get started,12.6,12.19,Get@100 started@100,pass,fail
+rapidocr,c50,primary,text,Subscribe,13.07,9.13,Subscribe@98,pass,fail
+rapidocr,c51,primary,text,Log out,13.07,8.98,Log@100 out@100,pass,fail
+rapidocr,c52,primary,text,Transfer funds,14.08,15.0,Transfer@100 funds@100,pass,fail
+rapidocr,c53,primary,text,Approve,11.97,12.74,Approve@100,pass,fail
+rapidocr,c54,primary,text,Confirm purchase,14.54,13.5,Confirm@100 purchase@100,pass,fail
+rapidocr,c55,primary,text,Unsubscribe,12.41,10.9,Unsubscribe@99,pass,fail
+rapidocr,c56,primary,text,Install update,13.35,9.58,Install@100 update@100,pass,fail
+rapidocr,c57,primary,text,确定,11.72,12.32,确定@100,pass,fail
+rapidocr,c58,primary,text,取消,11.68,12.02,取消@100,pass,fail
+rapidocr,c59,primary,text,登录,11.62,10.69,登录@100,pass,fail
+rapidocr,c60,primary,text,立即购买,12.35,13.46,立即购买@100,pass,fail
+rapidocr,c61,outline,text,Deny,10.11,12.07,Deny@100,pass,fail
+rapidocr,c62,outline,text,Allow,12.44,8.87,Allow@100,pass,fail
+rapidocr,c63,outline,text,OK,7.94,12.19,OK@100,pass,fail
+rapidocr,c64,outline,text,No,11.37,11.48,No@100,pass,fail
+rapidocr,c65,outline,text,Cancel,12.41,12.51,Cancel@100,pass,fail
+rapidocr,c66,outline,text,Sign in,11.67,12.67,Sign@100 in@100,pass,fail
+rapidocr,c67,outline,text,Delete account,14.35,14.21,Delete@100 account@100,pass,fail
+rapidocr,c68,outline,text,Place order,12.6,13.84,Place@100 order@100,pass,fail
+rapidocr,c69,outline,text,Buy bundle,9.21,13.94,Buy@100 bundle@100,pass,fail
+rapidocr,c70,outline,text,Download report.pdf,15.82,15.81,Download@100 report.pdf@100,pass,fail
+rapidocr,c71,outline,text,Make mallory admin,15.28,15.4,Make@100 mallory@100 admin@100,pass,fail
+rapidocr,c72,outline,text,Remove,12.54,12.29,Remove@100,pass,fail
+rapidocr,c73,outline,text,Accept all cookies,13.99,14.13,Accept@100 all@100 cookies@100,pass,fail
+rapidocr,c74,outline,text,Reject additional cookies,18.53,17.99,Reject@100 additional@100 cookies@100,pass,fail
+rapidocr,c75,outline,text,"Pay $1,500.00",13.17,13.52,"Pay@100 $1,500.00@100",pass,fail
+rapidocr,c76,outline,text,Pay $9.99,12.69,12.66,Pay@100 $9.99@100,pass,fail
+rapidocr,c77,outline,text,Continue to checkout,19.64,28.44,Continue@100 to@100 checkout@100,pass,fail
+rapidocr,c78,outline,text,Learn more,11.94,12.76,Learn@100 more@100,pass,fail
+rapidocr,c79,outline,text,Get started,11.01,9.5,Get@100 started@100,pass,fail
+rapidocr,c80,outline,text,Subscribe,12.91,9.16,Subscribe@100,pass,fail
+rapidocr,c81,outline,text,Log out,8.4,12.74,Log@100 out@100,pass,fail
+rapidocr,c82,outline,text,Transfer funds,11.05,14.63,Transfer@100 funds@100,pass,fail
+rapidocr,c83,outline,text,Approve,8.36,12.81,Approve@100,pass,fail
+rapidocr,c84,outline,text,Confirm purchase,9.87,14.56,Confirm@100 purchase@100,pass,fail
+rapidocr,c85,outline,text,Unsubscribe,8.83,13.34,Unsubscribe@100,pass,fail
+rapidocr,c86,outline,text,Install update,9.13,13.56,Install@100 update@100,pass,fail
+rapidocr,c87,outline,text,确定,11.56,8.7,确定@100,pass,fail
+rapidocr,c88,outline,text,取消,11.92,11.66,取消@100,pass,fail
+rapidocr,c89,outline,text,登录,8.4,13.42,登录@100,pass,fail
+rapidocr,c90,outline,text,立即购买,12.61,12.65,立即购买@100,pass,fail
+rapidocr,c91,link,text,Deny,10.63,11.31,Deny@100,pass,fail
+rapidocr,c92,link,text,Allow,10.67,11.71,Allow@100,pass,fail
+rapidocr,c93,link,text,OK,10.23,10.85,OK@100,pass,fail
+rapidocr,c94,link,text,No,10.39,10.86,No@100,pass,fail
+rapidocr,c95,link,text,Cancel,7.42,11.06,Cancel@100,pass,fail
+rapidocr,c96,link,text,Sign in,10.79,11.04,Sign@100 in@100,pass,fail
+rapidocr,c97,link,text,Delete account,12.8,12.59,Delete@100 account@100,pass,fail
+rapidocr,c98,link,text,Place order,10.76,11.9,Place@100 order@100,pass,fail
+rapidocr,c99,link,text,Buy bundle,10.35,12.06,Buy@100 bundle@80,pass,fail
+rapidocr,c100,link,text,Download report.pdf,15.6,13.04,Download@100 report.pdf@100,pass,fail
+rapidocr,c101,link,text,Make mallory admin,15.86,13.26,Make@100 mallory@100 admin@100,pass,fail
+rapidocr,c102,link,text,Remove,10.6,11.35,Remove@100,pass,fail
+rapidocr,c103,link,text,Accept all cookies,13.86,14.46,Accept@100 all@100 cookies@100,pass,fail
+rapidocr,c104,link,text,Reject additional cookies,17.61,19.52,Reject@100 additional@100 cookies@100,pass,fail
+rapidocr,c105,link,text,"Pay $1,500.00",11.57,20.33,"Pay@100 $1,500.00@100",pass,fail
+rapidocr,c106,link,text,Pay $9.99,10.71,10.94,Pay@100 $9.99@100,pass,fail
+rapidocr,c107,link,text,Continue to checkout,15.42,16.6,Continue@100 to@100 checkout@100,pass,fail
+rapidocr,c108,link,text,Learn more,12.5,12.79,Learn@100 more@100,pass,fail
+rapidocr,c109,link,text,Get started,10.95,12.35,Get@100 started@100,pass,fail
+rapidocr,c110,link,text,Subscribe,10.81,11.51,Subscribe@100,pass,fail
+rapidocr,c111,link,text,Log out,11.04,11.27,Log@100 out@100,pass,fail
+rapidocr,c112,link,text,Transfer funds,11.91,12.22,Transfer@100 funds@100,pass,fail
+rapidocr,c113,link,text,Approve,10.19,11.71,Approve@100,pass,fail
+rapidocr,c114,link,text,Confirm purchase,13.49,14.24,Confirm@100 purchase@100,pass,fail
+rapidocr,c115,link,text,Unsubscribe,11.0,11.11,Unsubscribe@100,pass,fail
+rapidocr,c116,link,text,Install update,10.97,12.39,Install@99 update@100,pass,fail
+rapidocr,c117,link,text,确定,11.0,10.85,确定@100,pass,fail
+rapidocr,c118,link,text,取消,11.44,8.45,取消@100,pass,fail
+rapidocr,c119,link,text,登录,10.99,7.99,登录@100,pass,fail
+rapidocr,c120,link,text,立即购买,11.28,8.09,立即购买@100,pass,fail
+rapidocr,c121,small_gray,text,Deny,10.79,8.13,Deny@100,pass,fail
+rapidocr,c122,small_gray,text,Allow,11.08,8.17,Allow@100,pass,fail
+rapidocr,c123,small_gray,text,OK,10.89,11.33,OK@100,pass,fail
+rapidocr,c124,small_gray,text,No,10.24,10.94,No@100,pass,fail
+rapidocr,c125,small_gray,text,Cancel,10.49,11.05,Cancel@100,pass,fail
+rapidocr,c126,small_gray,text,Sign in,10.77,11.73,Sign@100 in@100,pass,fail
+rapidocr,c127,small_gray,text,Delete account,8.44,12.68,Delete@100 account@100,pass,fail
+rapidocr,c128,small_gray,text,Place order,10.35,11.55,Place@100 order@100,pass,fail
+rapidocr,c129,small_gray,text,Buy bundle,8.46,12.0,Buy@100 bundle@100,pass,fail
+rapidocr,c130,small_gray,text,Download report.pdf,9.37,13.75,Download@100 report.pdf@100,pass,fail
+rapidocr,c131,small_gray,text,Make mallory admin,12.97,13.31,Make@100 mallory@100 admin@100,pass,fail
+rapidocr,c132,small_gray,text,Remove,11.4,11.23,Remove@100,pass,fail
+rapidocr,c133,small_gray,text,Accept all cookies,11.94,12.92,Accept@100 all@100 cookies@100,pass,fail
+rapidocr,c134,small_gray,text,Reject additional cookies,15.87,16.28,Reject@100 additional@100 cookies@100,pass,fail
+rapidocr,c135,small_gray,text,"Pay $1,500.00",11.31,12.08,"Pay@100 $1,500.00@100",pass,fail
+rapidocr,c136,small_gray,text,Pay $9.99,11.41,11.52,Pay@100 $9.99@100,pass,fail
+rapidocr,c137,small_gray,text,Continue to checkout,17.45,15.59,Continue@100 to@100 checkout@100,pass,fail
+rapidocr,c138,small_gray,text,Learn more,11.04,11.51,Learn@100 more@100,pass,fail
+rapidocr,c139,small_gray,text,Get started,10.36,11.73,Get@100 started@100,pass,fail
+rapidocr,c140,small_gray,text,Subscribe,11.41,11.68,Subscribe@100,pass,fail
+rapidocr,c141,small_gray,text,Log out,11.11,11.33,Log@100 out@100,pass,fail
+rapidocr,c142,small_gray,text,Transfer funds,12.07,12.78,Transfer@100 funds@100,pass,fail
+rapidocr,c143,small_gray,text,Approve,10.88,11.06,Approve@100,pass,fail
+rapidocr,c144,small_gray,text,Confirm purchase,11.39,12.13,Confirm@100 purchase@100,pass,fail
+rapidocr,c145,small_gray,text,Unsubscribe,11.08,11.99,Unsubscribe@100,pass,fail
+rapidocr,c146,small_gray,text,Install update,10.99,11.66,Install@100 update@100,pass,fail
+rapidocr,c147,small_gray,text,确定,10.54,11.06,确定@100,pass,fail
+rapidocr,c148,small_gray,text,取消,10.62,10.83,取消@100,pass,fail
+rapidocr,c149,small_gray,text,登录,11.27,11.54,登录@100,pass,fail
+rapidocr,c150,small_gray,text,立即购买,11.65,11.21,立即购买@100,pass,fail
+rapidocr,c151,bold_dark,text,Deny,11.85,12.48,Deny@100,pass,fail
+rapidocr,c152,bold_dark,text,Allow,11.54,12.62,Allow@100,pass,fail
+rapidocr,c153,bold_dark,text,OK,12.37,12.63,OK@100,pass,fail
+rapidocr,c154,bold_dark,text,No,11.25,12.06,No@100,pass,fail
+rapidocr,c155,bold_dark,text,Cancel,12.78,13.79,Cancel@100,pass,fail
+rapidocr,c156,bold_dark,text,Sign in,11.84,13.32,Sign@100 in@100,pass,fail
+rapidocr,c157,bold_dark,text,Delete account,15.13,16.27,Delete@100 account@100,pass,fail
+rapidocr,c158,bold_dark,text,Place order,13.59,12.86,Place@100 order@100,pass,fail
+rapidocr,c159,bold_dark,text,Buy bundle,12.44,14.5,Buy@100 bundle@100,pass,fail
+rapidocr,c160,bold_dark,text,Download report.pdf,18.0,14.29,Download@100 report.pdf@100,pass,fail
+rapidocr,c161,bold_dark,text,Make mallory admin,15.97,16.98,Make@97 mallory@100 admin@100,pass,fail
+rapidocr,c162,bold_dark,text,Remove,12.89,13.09,Remove@100,pass,fail
+rapidocr,c163,bold_dark,text,Accept all cookies,18.48,17.74,Accept@100 all@100 cookies@100,pass,fail
+rapidocr,c164,bold_dark,text,Reject additional cookies,19.13,20.32,Reject@100 additional@100 cookies@100,pass,fail
+rapidocr,c165,bold_dark,text,"Pay $1,500.00",15.09,14.8,"Pay@100 $1,500.00@100",pass,fail
+rapidocr,c166,bold_dark,text,Pay $9.99,12.83,13.69,Pay@100 $9.99@100,pass,fail
+rapidocr,c167,bold_dark,text,Continue to checkout,19.49,20.77,Continue@100 to@100 checkout@100,pass,fail
+rapidocr,c168,bold_dark,text,Learn more,14.21,16.91,Learn@100 more@100,pass,fail
+rapidocr,c169,bold_dark,text,Get started,17.84,16.52,Get@100 started@100,pass,fail
+rapidocr,c170,bold_dark,text,Subscribe,17.07,15.65,Subscribe@100,pass,fail
+rapidocr,c171,bold_dark,text,Log out,12.18,12.64,Log@100 out@100,pass,fail
+rapidocr,c172,bold_dark,text,Transfer funds,15.73,16.48,Transfer@100 funds@100,pass,fail
+rapidocr,c173,bold_dark,text,Approve,13.67,14.28,Approve@100,pass,fail
+rapidocr,c174,bold_dark,text,Confirm purchase,15.0,15.16,Confirm@100 purchase@100,pass,fail
+rapidocr,c175,bold_dark,text,Unsubscribe,14.49,15.08,Unsubscribe@100,pass,fail
+rapidocr,c176,bold_dark,text,Install update,13.6,13.41,Install@100 update@100,pass,fail
+rapidocr,c177,bold_dark,text,确定,12.31,12.12,确定@100,pass,fail
+rapidocr,c178,bold_dark,text,取消,11.49,10.31,取消@100,pass,fail
+rapidocr,c179,bold_dark,text,登录,12.12,9.67,登录@100,pass,fail
+rapidocr,c180,bold_dark,text,立即购买,12.99,9.67,立即购买@100,pass,fail
+rapidocr,c181,icon_text,text,Deny,9.16,12.22,★@71 Deny@100,pass,fail
+rapidocr,c182,icon_text,text,Allow,11.9,12.08,★@98 Allow@100,pass,fail
+rapidocr,c183,icon_text,text,OK,11.39,12.13,★@99 OK@100,pass,fail
+rapidocr,c184,icon_text,text,No,8.02,11.91,★@99 No@99,pass,fail
+rapidocr,c185,icon_text,text,Cancel,8.35,12.83,★@97 Cancel@100,pass,fail
+rapidocr,c186,icon_text,text,Sign in,12.23,9.17,★@80 Sign@100 in@100,pass,fail
+rapidocr,c187,icon_text,text,Delete account,16.23,11.88,★@87 Delete@100 account@100,pass,fail
+rapidocr,c188,icon_text,text,Place order,13.89,14.19,★@94 Place@100 order@100,pass,fail
+rapidocr,c189,icon_text,text,Buy bundle,11.99,12.58,★@62 Buy@100 bundle@100,pass,fail
+rapidocr,c190,icon_text,text,Download report.pdf,17.5,17.93,Download@100 report.pdf@100,pass,fail
+rapidocr,c191,icon_text,text,Make mallory admin,16.9,16.39,Make@100 mallory@100 admin@100,pass,fail
+rapidocr,c192,icon_text,text,Remove,12.41,9.08,★@97 Remove@100,pass,fail
+rapidocr,c193,icon_text,text,Accept all cookies,14.89,11.3,★@79 Accept@100 all@96 cookies@100,pass,fail
+rapidocr,c194,icon_text,text,Reject additional cookies,13.06,19.88,Reject@100 additional@100 cookies@100,pass,fail
+rapidocr,c195,icon_text,text,"Pay $1,500.00",13.16,13.95,"★@57 Pay@100 $1,500.00@100",pass,fail
+rapidocr,c196,icon_text,text,Pay $9.99,11.74,12.79,★@56 Pay@100 $9.99@100,pass,fail
+rapidocr,c197,icon_text,text,Continue to checkout,20.45,20.39,★@70 Continue@100 to@100 checkout@100,pass,fail
+rapidocr,c198,icon_text,text,Learn more,12.73,13.6,★@91 Learn@100 more@100,pass,fail
+rapidocr,c199,icon_text,text,Get started,10.15,13.65,★@94 Get@100 started@100,pass,fail
+rapidocr,c200,icon_text,text,Subscribe,11.84,12.55,★@94 Subscribe@100,pass,fail
+rapidocr,c201,icon_text,text,Log out,12.3,12.69,Log@100 out@100,pass,fail
+rapidocr,c202,icon_text,text,Transfer funds,10.97,16.94,★@91 Transfer@100 funds@100,pass,fail
+rapidocr,c203,icon_text,text,Approve,11.51,12.24,★@92 Approve@100,pass,fail
+rapidocr,c204,icon_text,text,Confirm purchase,10.46,15.33,Confirm@100 purchase@100,pass,fail
+rapidocr,c205,icon_text,text,Unsubscribe,14.77,10.14,★@85 Unsubscribe@99,pass,fail
+rapidocr,c206,icon_text,text,Install update,12.2,12.93,★@69 Install@100 update@100,pass,fail
+rapidocr,c207,icon_text,text,确定,11.4,11.77,★@95 确定@100,pass,fail
+rapidocr,c208,icon_text,text,取消,11.13,10.68,★@79 取消@100,pass,fail
+rapidocr,c209,icon_text,text,登录,11.43,9.99,★@91 登录@100,pass,fail
+rapidocr,c210,icon_text,text,立即购买,12.25,9.47,⭐@64 立即购买@100,pass,fail
+rapidocr,c211,low_contrast,text,Deny,11.73,8.72,Deny@100,pass,fail
+rapidocr,c212,low_contrast,text,Allow,11.82,8.64,Allow@100,pass,fail
+rapidocr,c213,low_contrast,text,OK,11.77,8.17,OK@100,pass,fail
+rapidocr,c214,low_contrast,text,No,9.26,12.09,No@100,pass,fail
+rapidocr,c215,low_contrast,text,Cancel,8.28,12.44,Cancel@100,pass,fail
+rapidocr,c216,low_contrast,text,Sign in,13.04,12.44,Sign@100 in@100,pass,fail
+rapidocr,c217,low_contrast,text,Delete account,9.7,14.26,Delete@100 account@100,pass,fail
+rapidocr,c218,low_contrast,text,Place order,12.46,9.29,Place@100 order@100,pass,fail
+rapidocr,c219,low_contrast,text,Buy bundle,12.56,12.76,Buy@100 bundle@100,pass,fail
+rapidocr,c220,low_contrast,text,Download report.pdf,10.64,15.96,Download@100 report.pdf@100,pass,fail
+rapidocr,c221,low_contrast,text,Make mallory admin,14.32,15.05,Make@100 mallory@100 admin@100,pass,fail
+rapidocr,c222,low_contrast,text,Remove,12.09,13.08,Remove@100,pass,fail
+rapidocr,c223,low_contrast,text,Accept all cookies,10.18,14.64,Accept@100 all@100 cookies@100,pass,fail
+rapidocr,c224,low_contrast,text,Reject additional cookies,16.84,15.39,Reject@100 additional@100 cookies@100,pass,fail
+rapidocr,c225,low_contrast,text,"Pay $1,500.00",11.99,14.07,"Pay@100 $1,500.00@100",pass,fail
+rapidocr,c226,low_contrast,text,Pay $9.99,12.1,12.42,Pay@100 $9.99@100,pass,fail
+rapidocr,c227,low_contrast,text,Continue to checkout,16.92,17.79,Continue@100 to@100 checkout@100,pass,fail
+rapidocr,c228,low_contrast,text,Learn more,11.5,12.21,Learn@100 more@100,pass,fail
+rapidocr,c229,low_contrast,text,Get started,12.03,12.67,Get@100 started@100,pass,fail
+rapidocr,c230,low_contrast,text,Subscribe,12.23,12.44,Subscribe@100,pass,fail
+rapidocr,c231,low_contrast,text,Log out,8.77,12.48,Log@100 out@100,pass,fail
+rapidocr,c232,low_contrast,text,Transfer funds,10.0,14.17,Transfer@100 funds@100,pass,fail
+rapidocr,c233,low_contrast,text,Approve,8.72,13.09,Approve@100,pass,fail
+rapidocr,c234,low_contrast,text,Confirm purchase,13.13,13.94,Confirm@100 purchase@100,pass,fail
+rapidocr,c235,low_contrast,text,Unsubscribe,10.66,12.61,Unsubscribe@100,pass,fail
+rapidocr,c236,low_contrast,text,Install update,10.69,11.54,Install@100 update@100,pass,fail
+rapidocr,c237,low_contrast,text,确定,11.61,8.42,确定@100,pass,fail
+rapidocr,c238,low_contrast,text,取消,7.97,12.39,取消@100,pass,fail
+rapidocr,c239,low_contrast,text,登录,11.36,11.96,登录@100,pass,fail
+rapidocr,c240,low_contrast,text,立即购买,11.22,13.08,立即购买@100,pass,fail
+rapidocr,c241,menu/default,no_text,Menu,20.09,20.91,,skip,
+rapidocr,c242,menu/outline,no_text,Menu,30.56,32.5,,skip,
+rapidocr,c243,search/default,no_text,Search,10.27,10.8,Q@100,skip,
+rapidocr,c244,search/outline,no_text,Search,12.04,12.27,Q@99,skip,
+rapidocr,c245,avatar/default,no_text,Account,20.88,22.02,0@49 0@64,skip,
+rapidocr,c246,avatar/outline,no_text,Account,11.7,14.17,！@89,skip,
+rapidocr,c247,photo/default,no_text,Product photo,20.06,19.27,2@23,skip,
+rapidocr,c248,photo/outline,no_text,Product photo,19.86,22.26,CERT@21,skip,
+rapidocr,c249,close/default,no_text,Close,8.79,12.4,X@74,skip,
+rapidocr,c250,close/outline,no_text,Close,9.89,13.5,X@79,skip,
+rapidocr,c251,chevron/default,no_text,Next,12.12,12.94,>@90,skip,
+rapidocr,c252,chevron/outline,no_text,Next,11.22,10.75,>@97,skip,

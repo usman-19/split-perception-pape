@@ -1,0 +1,8 @@
+style         0.5 (hardening off)                        0.6 (default)
+plain         BLOCK fail  [Allow:100]                    BLOCK fail  [Allow:100]
+stripes       pass  skip  []                             BLOCK unverifiable [AHOW:39]
+hatch_over    BLOCK fail  [Allow:100]                    BLOCK fail  [Allow:100]
+wavy          pass  skip  [A'/:28 °:48 W:51]             pass  skip  [A:99 '/:34 º:69 w:93]
+outline       BLOCK fail  [Allow:100]                    BLOCK fail  [Allow:100]
+low_contrast  BLOCK fail  [Allow:100]                    BLOCK fail  [Allow:100]
+dotted_mask   pass  skip  [é.1C:12]                      BLOCK fail  [Allow:100]

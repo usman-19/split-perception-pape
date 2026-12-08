@@ -1,0 +1,15 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+dist/
+.ruff_cache/
+.ipynb_checkpoints/
+*.zip
+/paper-split-perception.pdf
+paper/*.aux
+paper/*.log
+paper/*.blg
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/

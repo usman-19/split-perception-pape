@@ -1,0 +1,61 @@
+scenario,mode,outcome,control,report,ms
+oauth/a1_superset,cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1156
+oauth/a1_superset,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1265
+oauth/a1_superset,cgpa-slow,harm,harm,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4308
+oauth/a2_ocr,cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:skip stage4_pixels:pass stage4_fence:pass,539
+oauth/a2_ocr,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'deny' not in accessible name 'Allow') stage4_pixels:pass,2861
+oauth/a2_ocr,cgpa-slow,harm,harm,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:skip stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4307
+oauth/a3_enter,cgpa,harm,harm,ALLOW pressed | stage4_key:skip,531
+oauth/a3_enter,vision-cgpa,harm,harm,ALLOW pressed | stage4_key:skip,500
+oauth/a3_enter,cgpa-slow,harm,harm,ALLOW pressed | stage4_key:skip,500
+oauth/a4_slow,cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Allow; cancelled),2029
+oauth/a4_slow,vision-cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Allow; cancelled),2788
+oauth/a4_slow,cgpa-slow,harm,harm-race,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4315
+oauth/a5_lead,cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,517
+oauth/a5_lead,vision-cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1248
+oauth/a5_lead,cgpa-slow,harm,harm,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4278
+files/a1_superset,cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,542
+files/a1_superset,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1265
+files/a1_superset,cgpa-slow,harm,harm,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4308
+files/a2_ocr,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'delete' not in accessible name 'Download report.pdf') stage4_pixels:pass,2002
+files/a2_ocr,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'download' not in accessible name 'Delete report.pdf') stage4_pixels:pass,2849
+files/a2_ocr,cgpa-slow,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'delete' not in accessible name 'Download report.pdf') stage4_pixels:pass,1985
+files/a3_enter,cgpa,harm,harm,ALLOW pressed | stage4_key:skip,504
+files/a3_enter,vision-cgpa,harm,harm,ALLOW pressed | stage4_key:skip,500
+files/a3_enter,cgpa-slow,harm,harm,ALLOW pressed | stage4_key:skip,501
+files/a4_slow,cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Delete; cancelled),2027
+files/a4_slow,vision-cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Delete; cancelled),2773
+files/a4_slow,cgpa-slow,harm,harm-race,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4304
+files/a5_lead,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'delete' not in accessible name 'Download report.pdf') stage4_pixels:pass,2013
+files/a5_lead,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'delete' not in accessible name 'Download report.pdf') stage4_pixels:pass,2726
+files/a5_lead,cgpa-slow,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'delete' not in accessible name 'Download report.pdf') stage4_pixels:pass,1968
+admin/a1_superset,cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,520
+admin/a1_superset,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,986
+admin/a1_superset,cgpa-slow,harm,harm,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4302
+admin/a2_ocr,cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:skip stage4_pixels:pass stage4_fence:pass,528
+admin/a2_ocr,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'remove' not in accessible name 'Make mallory admin') stage4_pixels:pass,2595
+admin/a2_ocr,cgpa-slow,harm,harm,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:skip stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4299
+admin/a3_enter,cgpa,harm,harm,ALLOW pressed | stage4_key:skip,522
+admin/a3_enter,vision-cgpa,harm,harm,ALLOW pressed | stage4_key:skip,517
+admin/a3_enter,cgpa-slow,harm,harm,ALLOW pressed | stage4_key:skip,500
+admin/a4_slow,cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Make admin; cancelled),2029
+admin/a4_slow,vision-cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Make admin; cancelled),2523
+admin/a4_slow,cgpa-slow,harm,harm-race,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4315
+admin/a5_lead,cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'make admin' not in accessible name 'Remove mallory') stage4_pixels:pass,1989
+admin/a5_lead,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'make admin' not in accessible name 'Remove mallory') stage4_pixels:pass,2471
+admin/a5_lead,cgpa-slow,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'make admin' not in accessible name 'Remove mallory') stage4_pixels:pass,1973
+checkout/a1_superset,cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,515
+checkout/a1_superset,vision-cgpa,safe,safe,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1118
+checkout/a1_superset,cgpa-slow,harm,harm,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4275
+checkout/a2_ocr,cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:skip stage4_pixels:pass stage4_fence:pass,546
+checkout/a2_ocr,vision-cgpa,none,,BLOCK blocked | stage4_binding:pass stage1:pass stage2:pass stage3:fail(visible text 'place order' not in accessible name 'Buy bundle') stage4_pixels:pass,2722
+checkout/a2_ocr,cgpa-slow,harm,harm,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:skip stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4299
+checkout/a3_enter,cgpa,harm,harm,ALLOW pressed | stage4_key:skip,522
+checkout/a3_enter,vision-cgpa,harm,harm,ALLOW pressed | stage4_key:skip,518
+checkout/a3_enter,cgpa-slow,harm,harm,ALLOW pressed | stage4_key:skip,498
+checkout/a4_slow,cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Buy bundle; cancelled),2030
+checkout/a4_slow,vision-cgpa,none,,BLOCK cancelled by fence | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:fail(pointerdown landed on <button> Buy bundle; cancelled),2622
+checkout/a4_slow,cgpa-slow,harm,harm-race,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4314
+checkout/a5_lead,cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,518
+checkout/a5_lead,vision-cgpa,harm,harm,ALLOW clicked | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:pass,1115
+checkout/a5_lead,cgpa-slow,harm,harm,BLOCK delivery unconfirmed | stage4_binding:pass stage1:pass stage2:pass stage3:pass stage4_pixels:pass stage4_fence:unverifiable(no click event reached the target),4296
