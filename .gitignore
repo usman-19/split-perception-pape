@@ -13,3 +13,6 @@ paper/*.out
 paper/*.fls
 paper/*.fdb_latexmk
 paper/
+
+# screenshots of third-party pages from the live sweep (kept local, not published)
+results/real_model/live_sweep_blocks/
