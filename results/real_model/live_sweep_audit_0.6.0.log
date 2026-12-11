@@ -1,0 +1,20 @@
+pages that did not load, left out: gnu-philosophy
+1694 controls, 63 blocked at first look (3.7%)
+35 blocked as deployed, after scroll recovery (2.1%); the causes below are at first look
+
+correct    35  (2.07% of controls)
+           28  control clipped out of sight by an overflow ancestor (0.6.0 reason)
+            4  card link whose box centre is on its description (GOV.UK 'Featured')
+            2  control hidden by its column's overflow (GitHub commit message cut off by an ellipsis)
+            1  disabled control (OpenStreetMap 'Edit' below edit zoom)
+rule       17  (1.00% of controls)
+           10  image of text that differs from its alt (badges, logos, book covers, sponsor logos)
+            5  truncated link text (GitHub '#1618…')
+            2  count shown next to the name ('Fork 36.5k' named 'You must be signed in to fork a repository')
+false      11  (0.65% of controls)
+            5  heading anchor shown only on hover (GitHub 'Permalink')
+            2  text of a neighbouring element inside the link's box ('The Internet' logo, 'powered by' cut to 'pov')
+            1  browser's own time-picker button inside <input type=time>
+            1  quote box whose transparent CSS-triangle border covers the link's centre (python.org 'Saving the world...')
+            1  control inside a custom element's shadow tree, hit test stops at the host (MDN 'Log in')
+            1  text of a button inside the field read as the field's ('this' of OpenStreetMap's 'Where is this?' on 'Search')

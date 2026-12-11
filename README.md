@@ -322,6 +322,19 @@ field's crop (controls wholly inside the target are masked before OCR: `Policy.m
 after a recovery scroll that clipped part of a tall target, stage 4 compares full layout boxes instead of reporting
 "resized" (GitHub commit links).
 
+### The 0.6.1 sweep (Chromium 159, WSL; Dec 2026; the one the paper reports)
+
+2,050 controls on 25 pages (gnu.org did not load and is left out; the 0.6.0 sweep above counted Chrome's error
+page for it as 3 controls, so its true totals are 1,694 controls on 25 pages). 36 blocked as deployed (1.8%), 134
+at first look (6.5%, mostly under the python.org/PyPI donation pop-up, cleared by recovery); median 79 ms, p95
+102 ms. Every block reviewed: correct 3 as deployed (a PyPI sponsor logo at the page's foot under the pop-up, a
+GitHub link cut off by its column, OpenStreetMap's disabled 'Edit'), rule 21, false 12 (0.59%: 5 GitHub
+permalinks, 4 GOV.UK card links whose own description covers half their box, 2 'pov', the time picker). The two
+0.6.1 fixes hold: python.org's quote box and OpenStreetMap's 'this' are no longer blocked. New in this run: since
+0.6.1 clicks an inset point on the GOV.UK cards, stage 2 now refuses them because the card's description, which
+activates nothing, covers two inset points. `harnesses/live_sweep.py` now skips a page that does not load, and
+`experiments/sweep_audit.py` and `paper/make_tables.py` leave such pages out of the counts.
+
 ## Step 3: coordinate-click agents (cgpa/point.py; harnesses vision-cgpa, browser-use-xy)
 
 A screenshot agent clicks `(x, y)` and names no element. Its intent is what it saw there, so CGPA binds the point:

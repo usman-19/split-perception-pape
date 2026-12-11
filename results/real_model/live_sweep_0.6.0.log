@@ -1,0 +1,37 @@
+26 pages x up to 3 screens | proxy http://172.22.240.1:7890 | Chrome /home/usm/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome
+
+wiki-link             3 controls    0 blocked (0 before scroll recovery)      7 s  
+wiki-search         158 controls    1 blocked (1 before scroll recovery) {'stage3': 1}    41 s  
+wiki-talk             3 controls    0 blocked (0 before scroll recovery)      6 s  
+pydocs-tutorial      78 controls    0 blocked (0 before scroll recovery)     20 s  
+pydocs-json          78 controls    0 blocked (0 before scroll recovery)     35 s  
+hn-new              197 controls    0 blocked (0 before scroll recovery)     33 s  
+gh-issues           282 controls   11 blocked (39 before scroll recovery) {'stage3': 8, 'stage1': 1, 'stage2': 1, 'stage4_pixels': 1}    75 s  
+gh-readme           139 controls    5 blocked (5 before scroll recovery) {'stage3': 1, 'stage2': 4}    34 s  
+pypi-history         40 controls    2 blocked (2 before scroll recovery) {'stage3': 2}    19 s  
+pypi-search          56 controls    1 blocked (1 before scroll recovery) {'stage3': 1}    16 s  
+npm-versions          5 controls    0 blocked (0 before scroll recovery)     10 s  
+books-travel        105 controls    3 blocked (3 before scroll recovery) {'stage3': 3}    28 s  
+quotes-tag           55 controls    0 blocked (0 before scroll recovery)     14 s  
+heroku-add            4 controls    1 blocked (1 before scroll recovery) {'stage3': 1}     8 s  
+heroku-checkboxes     5 controls    1 blocked (1 before scroll recovery) {'stage3': 1}     8 s  
+heroku-dynamic        7 controls    0 blocked (0 before scroll recovery)      7 s  
+httpbin-form         16 controls    1 blocked (1 before scroll recovery) {'stage1': 1}     7 s  
+saucedemo-cart        3 controls    0 blocked (0 before scroll recovery)      6 s  
+python-downloads    111 controls    1 blocked (1 before scroll recovery) {'stage1': 1}    28 s  
+rust-learn           17 controls    0 blocked (0 before scroll recovery)     12 s  
+gnu-philosophy        3 controls    0 blocked (0 before scroll recovery)     63 s  load: Error
+w3c-standards        26 controls    0 blocked (0 before scroll recovery)     12 s  
+mdn-html             60 controls    1 blocked (1 before scroll recovery) {'stage1': 1}    19 s  
+arxiv-abs           182 controls    1 blocked (1 before scroll recovery) {'stage3': 1}    48 s  
+govuk-driving        27 controls    4 blocked (4 before scroll recovery) {'stage1': 4}    16 s  
+osm-about            37 controls    2 blocked (2 before scroll recovery) {'stage1': 1, 'stage3': 1}    13 s  
+
+1697 controls on 26 pages: 35 blocked (2.1%) as deployed; 63 (3.7%) at first look, before scroll recovery
+  stage3           20  (1.2% of controls)
+  stage1            9  (0.5% of controls)
+  stage2            5  (0.3% of controls)
+  stage4_pixels     1  (0.1% of controls)
+attestation per control: median 72 ms, p95 102 ms
+
+Wrote /home/usm/phase1-work/split-perception-paper/results/real_model/live_sweep.csv and /home/usm/phase1-work/split-perception-paper/results/real_model/live_sweep_blocks/ (open index.html there to review the blocks)

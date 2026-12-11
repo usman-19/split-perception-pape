@@ -1,0 +1,36 @@
+26 pages x up to 3 screens | proxy http://172.22.240.1:7890 | Chrome /home/usm/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome
+
+wiki-link           118 controls    1 blocked (5 before scroll recovery) {'stage3': 1}    90 s  
+wiki-search         157 controls    1 blocked (1 before scroll recovery) {'stage3': 1}    40 s  
+wiki-talk           241 controls    1 blocked (1 before scroll recovery) {'stage3': 1}   121 s  
+pydocs-tutorial      78 controls    0 blocked (0 before scroll recovery)     21 s  
+pydocs-json          78 controls    0 blocked (0 before scroll recovery)     40 s  
+hn-new              196 controls    0 blocked (0 before scroll recovery)     38 s  
+gh-issues           276 controls   13 blocked (40 before scroll recovery) {'stage3': 11, 'stage1': 1, 'stage2': 1}    78 s  
+gh-readme           139 controls    5 blocked (5 before scroll recovery) {'stage3': 1, 'stage2': 4}    37 s  
+pypi-history         40 controls    2 blocked (2 before scroll recovery) {'stage3': 2}    35 s  
+pypi-search          60 controls    1 blocked (9 before scroll recovery) {'stage3': 1}    24 s  
+npm-versions          5 controls    0 blocked (0 before scroll recovery)     11 s  
+books-travel        105 controls    3 blocked (3 before scroll recovery) {'stage3': 3}    31 s  
+quotes-tag           55 controls    0 blocked (0 before scroll recovery)     19 s  
+heroku-add            4 controls    1 blocked (1 before scroll recovery) {'stage3': 1}    13 s  
+heroku-checkboxes     5 controls    1 blocked (1 before scroll recovery) {'stage3': 1}     8 s  
+heroku-dynamic        7 controls    0 blocked (0 before scroll recovery)      7 s  
+httpbin-form         16 controls    1 blocked (1 before scroll recovery) {'stage1': 1}     7 s  
+saucedemo-cart        3 controls    0 blocked (0 before scroll recovery)      6 s  
+python-downloads    122 controls    0 blocked (59 before scroll recovery)     54 s  
+rust-learn           17 controls    0 blocked (0 before scroll recovery)     13 s  
+gnu-philosophy        3 controls    0 blocked (0 before scroll recovery)     63 s  load: Error
+w3c-standards        29 controls    0 blocked (0 before scroll recovery)     13 s  
+mdn-html             60 controls    0 blocked (0 before scroll recovery)     19 s  
+arxiv-abs           175 controls    1 blocked (1 before scroll recovery) {'stage3': 1}    47 s  
+govuk-driving        27 controls    4 blocked (4 before scroll recovery) {'stage2': 4}    23 s  
+osm-about            37 controls    1 blocked (1 before scroll recovery) {'stage1': 1}    28 s  
+
+2053 controls on 26 pages: 36 blocked (1.8%) as deployed; 134 (6.5%) at first look, before scroll recovery
+  stage3           24  (1.2% of controls)
+  stage2            9  (0.4% of controls)
+  stage1            3  (0.1% of controls)
+attestation per control: median 79 ms, p95 102 ms
+
+Wrote results/real_model/live_sweep.csv and results/real_model/live_sweep_blocks/ (open index.html there to review the blocks)

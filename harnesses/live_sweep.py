@@ -80,6 +80,9 @@ async def sweep_page(pid: str, url: str, chrome: str, proxy: str | None, screens
             except Exception as e:
                 note = f"load: {type(e).__name__}"
             await page.wait_for_timeout(2500)                     # late banners, lazy content
+            if page.url.startswith("chrome-error://"):           # did not load: Chrome's error page is no site
+                await b.close()
+                return rows, (note or "load: failed") + ", page left out"
             g = await Guard.attach(page, Policy())
             await g.warm_up()
             seen: set[tuple[int, int]] = set()

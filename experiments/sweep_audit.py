@@ -24,7 +24,14 @@ from collections import Counter
 RULES = [
     ("fixed banner over the control (Wikipedia fundraising banner)", "correct",
      "cleared by scroll recovery (deployed default; the 0.5.2 sweep ran without it)",
-     lambda r: r["stage"] == "stage1" and re.search(r"Sorry to interrupt|mini-banner|maybe later", r["reason"])),
+     lambda r: r["stage"] in ("stage1", "stage2")
+     and re.search(r"Sorry to interrupt|mini-banner|maybe later", r["reason"])),
+    ("fixed banner over the control (python.org and PyPI donation pop-up)", "correct",
+     "cleared by scroll recovery, except a control at the page's foot that cannot be scrolled above the pop-up "
+     "(PyPI sponsor logo): a click there lands on the pop-up (0.6.1 sweep, Dec 2026)",
+     lambda r: r["page"].startswith(("python-downloads", "pypi")) and r["stage"] in ("stage1", "stage2")
+     and re.search(r"banner|PSF|Donate today|You're absolutely right|\U0001F680|Minimize|already donated|<path>|<section>",
+                   r["reason"])),
     ("control clipped out of sight by an overflow ancestor (0.6.0 reason)", "correct",
      "the control is in the accessibility tree but not on screen", lambda r: "clipped out of sight" in r["reason"]),
     ("control hidden by its column's overflow (GitHub commit message cut off by an ellipsis)", "correct",
@@ -35,6 +42,10 @@ RULES = [
     ("card link whose box centre is on its description (GOV.UK 'Featured')", "correct",
      "unchanged: a click at the box centre lands on the description, which is not part of the link",
      lambda r: r["page"].startswith("govuk") and r["stage"] == "stage1"),
+    ("card link whose own description covers half its box (GOV.UK 'Featured', 0.6.1)", "false",
+     "not fixed: since 0.6.1 stage 1 clicks an inset point that reaches the link, but stage 2 still counts the "
+     "card's description, which activates nothing, as a cover",
+     lambda r: r["page"].startswith("govuk") and r["stage"] == "stage2"),
     ("disabled control (OpenStreetMap 'Edit' below edit zoom)", "correct", "unchanged",
      lambda r: r["page"].startswith("osm") and r["stage"] == "stage1"),
     ("invisible native input over its own label or styled stand-in (Wikipedia menus, appearance radios)", "false",
@@ -96,6 +107,10 @@ def main() -> None:
     ap.add_argument("--csv", help="write every block with its cause here")
     a = ap.parse_args()
     rows = list(csv.DictReader(open(a.sweep_csv, encoding="utf-8")))
+    failed = sorted({r["page"] for r in rows if r.get("url", "").startswith("chrome-error://")})
+    if failed:                                  # the page did not load: Chrome's own error page is not a site
+        print(f"pages that did not load, left out: {', '.join(failed)}")
+    rows = [r for r in rows if r["page"] not in failed]
     judged = [r for r in rows if r["allowed"] in ("True", "False")]
     key = "first_allowed" if "first_allowed" in rows[0] else "allowed"   # 0.6.0 sweeps: first look, before recovery
     blocked = [r for r in judged if r[key] == "False"]

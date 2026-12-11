@@ -1,0 +1,19 @@
+pages that did not load, left out: gnu-philosophy
+2050 controls, 134 blocked at first look (6.5%)
+36 blocked as deployed, after scroll recovery (1.8%); the causes below are at first look
+
+correct   101  (4.93% of controls)
+           68  fixed banner over the control (python.org and PyPI donation pop-up)
+           24  control clipped out of sight by an overflow ancestor (0.6.0 reason)
+            4  fixed banner over the control (Wikipedia fundraising banner)
+            4  control hidden by its column's overflow (GitHub commit message cut off by an ellipsis)
+            1  disabled control (OpenStreetMap 'Edit' below edit zoom)
+rule       21  (1.02% of controls)
+           11  image of text that differs from its alt (badges, logos, book covers, sponsor logos)
+            8  truncated link text (GitHub '#1618…')
+            2  count shown next to the name ('Fork 36.5k' named 'You must be signed in to fork a repository')
+false      12  (0.59% of controls)
+            5  heading anchor shown only on hover (GitHub 'Permalink')
+            4  card link whose own description covers half its box (GOV.UK 'Featured', 0.6.1)
+            2  text of a neighbouring element inside the link's box ('The Internet' logo, 'powered by' cut to 'pov')
+            1  browser's own time-picker button inside <input type=time>
