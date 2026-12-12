@@ -7,6 +7,8 @@ name = "cgpa"
 version = "0.6.1"
 description = "Compositor-Grounded Perception Attestation: deterministic action attestation for computer-use agents"
 requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Usman Ghani" }]
 dependencies = ["playwright>=1.40", "Pillow>=10", "numpy>=1.24"]
 
 [project.optional-dependencies]

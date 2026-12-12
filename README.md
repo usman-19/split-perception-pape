@@ -567,3 +567,7 @@ The OCR tests run once per installed backend. The Playwright MCP experiment also
 
 Set `CGPA_CHROMIUM=/path/to/chrome` to test against a specific browser binary; the default is Playwright's
 Chromium.
+
+## License
+
+The code is released under the MIT License; see [LICENSE](LICENSE).
